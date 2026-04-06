@@ -1,0 +1,29 @@
+{
+    "sales_trend": [
+        {"OrderMonth": "2023-01-01", "MonthlyRevenue": 1200000, "OrderCount": 450},
+        {"OrderMonth": "2023-02-01", "MonthlyRevenue": 1450000, "OrderCount": 510},
+        {"OrderMonth": "2023-03-01", "MonthlyRevenue": 1380000, "OrderCount": 490},
+        {"OrderMonth": "2023-04-01", "MonthlyRevenue": 1600000, "OrderCount": 580},
+        {"OrderMonth": "2023-05-01", "MonthlyRevenue": 1550000, "OrderCount": 550},
+        {"OrderMonth": "2023-06-01", "MonthlyRevenue": 1800000, "OrderCount": 620}
+    ],
+    "territory_revenue": [
+        {"Territory": "North America", "Revenue": 4500000},
+        {"Territory": "Europe", "Revenue": 3200000},
+        {"Territory": "Pacific", "Revenue": 1500000},
+        {"Territory": "South America", "Revenue": 800000}
+    ],
+    "category_revenue": [
+        {"Category": "Bikes", "Revenue": 5500000},
+        {"Category": "Components", "Revenue": 2100000},
+        {"Category": "Clothing", "Revenue": 1200000},
+        {"Category": "Accessories", "Revenue": 900000}
+    ],
+    "top_products": [
+        {"Name": "Mountain-100 Silver, 38", "Revenue": 850000, "Quantity": 120},
+        {"Name": "Road-150 Red, 48", "Revenue": 720000, "Quantity": 150},
+        {"Name": "Sport-100 Helmet, Blue", "Revenue": 450000, "Quantity": 2200},
+        {"Name": "AWC Logo Cap", "Revenue": 310000, "Quantity": 3500},
+        {"Name": "Long-Sleeve Logo Jersey, L", "Revenue": 280000, "Quantity": 980}
+    ]
+}

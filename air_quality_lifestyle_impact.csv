@@ -1,0 +1,1001 @@
+Date,State,City,Lat,Long,AQI,PM2.5,PM10,Sleep Hours,Energy Level,Headache,Breathing Issue,Productivity Score,Health Risk Level
+2023-01-02,Gujarat,Ahmedabad,23.0225,72.5714,382,215.9,352.0,6.9,2,Yes,Yes,23.39,High Risk
+2023-01-08,Gujarat,Ahmedabad,23.0225,72.5714,187,110.7,175.9,7.4,5,Yes,No,45.35,Moderate Risk
+2023-01-28,Gujarat,Ahmedabad,23.0225,72.5714,319,182.6,265.7,6.2,3,No,No,29.41,High Risk
+2023-03-03,Gujarat,Ahmedabad,23.0225,72.5714,204,113.5,192.8,6.3,3,Yes,No,27.57,High Risk
+2023-04-04,Gujarat,Ahmedabad,23.0225,72.5714,203,130.1,196.5,7.1,6,Yes,No,53.31,High Risk
+2023-04-16,Gujarat,Ahmedabad,23.0225,72.5714,64,53.6,63.0,7.1,10,No,No,84.99,Low Risk
+2023-04-19,Gujarat,Ahmedabad,23.0225,72.5714,165,90.6,157.6,7.4,7,Yes,No,67.86,Moderate Risk
+2023-04-21,Gujarat,Ahmedabad,23.0225,72.5714,206,140.7,184.9,7.5,6,No,No,62.37,High Risk
+2023-05-29,Gujarat,Ahmedabad,23.0225,72.5714,224,132.8,195.2,6.7,3,No,No,31.05,High Risk
+2023-07-22,Gujarat,Ahmedabad,23.0225,72.5714,263,153.1,227.3,6.7,5,Yes,No,42.04,High Risk
+2023-07-26,Gujarat,Ahmedabad,23.0225,72.5714,181,112.1,162.5,7.6,7,No,No,64.84,Moderate Risk
+2023-08-12,Gujarat,Ahmedabad,23.0225,72.5714,203,149.5,186.7,7.1,4,No,No,40.24,High Risk
+2023-08-20,Gujarat,Ahmedabad,23.0225,72.5714,244,148.2,215.5,6.6,6,Yes,No,49.54,High Risk
+2023-08-24,Gujarat,Ahmedabad,23.0225,72.5714,127,79.0,82.3,8.1,7,No,No,71.07,Moderate Risk
+2023-09-06,Gujarat,Ahmedabad,23.0225,72.5714,275,179.7,255.6,6.6,2,Yes,No,20.84,High Risk
+2023-09-07,Gujarat,Ahmedabad,23.0225,72.5714,159,81.7,172.9,7.9,6,Yes,No,65.41,Moderate Risk
+2023-09-15,Gujarat,Ahmedabad,23.0225,72.5714,229,135.2,202.1,7.7,5,No,No,47.77,High Risk
+2023-10-30,Gujarat,Ahmedabad,23.0225,72.5714,176,105.2,159.2,7.5,8,No,No,72.47,Moderate Risk
+2023-12-05,Gujarat,Ahmedabad,23.0225,72.5714,221,120.4,198.8,6.9,4,Yes,No,37.05,High Risk
+2023-12-27,Gujarat,Ahmedabad,23.0225,72.5714,296,176.2,280.7,7.3,5,No,No,47.23,High Risk
+2024-01-25,Gujarat,Ahmedabad,23.0225,72.5714,393,245.8,340.2,4.9,2,No,Yes,12.43,High Risk
+2024-03-30,Gujarat,Ahmedabad,23.0225,72.5714,206,115.0,197.6,6.5,7,No,No,57.35,High Risk
+2024-04-10,Gujarat,Ahmedabad,23.0225,72.5714,209,127.9,189.4,7.5,5,Yes,No,53.07,High Risk
+2024-04-18,Gujarat,Ahmedabad,23.0225,72.5714,150,91.6,119.6,8.1,6,No,No,59.39,Moderate Risk
+2024-04-26,Gujarat,Ahmedabad,23.0225,72.5714,155,107.0,153.4,7.6,6,No,No,56.69,Moderate Risk
+2024-04-27,Gujarat,Ahmedabad,23.0225,72.5714,214,119.4,191.3,7.5,6,Yes,No,58.35,High Risk
+2024-05-06,Gujarat,Ahmedabad,23.0225,72.5714,76,49.0,75.3,8.3,8,No,No,88.42,Low Risk
+2023-01-08,Punjab,Amritsar,31.634,74.8723,302,176.4,274.0,7.3,4,Yes,Yes,42.3,High Risk
+2023-01-19,Punjab,Amritsar,31.634,74.8723,279,171.1,241.7,6.5,3,No,Yes,26.76,High Risk
+2023-01-23,Punjab,Amritsar,31.634,74.8723,330,219.8,305.6,6.2,2,Yes,Yes,20.76,High Risk
+2023-02-17,Punjab,Amritsar,31.634,74.8723,273,156.1,209.7,7.0,4,Yes,Yes,39.83,High Risk
+2023-03-31,Punjab,Amritsar,31.634,74.8723,257,139.8,244.2,6.5,3,No,No,28.47,High Risk
+2023-04-10,Punjab,Amritsar,31.634,74.8723,83,49.8,86.0,8.8,8,No,No,91.96,Low Risk
+2023-04-15,Punjab,Amritsar,31.634,74.8723,299,161.2,277.2,7.1,3,No,No,32.79,High Risk
+2023-04-29,Punjab,Amritsar,31.634,74.8723,297,190.0,260.3,6.0,5,No,No,38.71,High Risk
+2023-05-09,Punjab,Amritsar,31.634,74.8723,140,84.2,111.8,7.6,6,No,No,62.45,Moderate Risk
+2023-08-02,Punjab,Amritsar,31.634,74.8723,257,160.9,237.1,6.5,5,Yes,No,39.83,High Risk
+2023-08-15,Punjab,Amritsar,31.634,74.8723,238,130.2,199.1,7.1,5,Yes,No,51.05,High Risk
+2023-08-23,Punjab,Amritsar,31.634,74.8723,277,154.4,303.3,6.6,4,Yes,Yes,33.43,High Risk
+2023-09-25,Punjab,Amritsar,31.634,74.8723,218,122.3,215.5,6.7,7,Yes,No,57.42,High Risk
+2023-10-21,Punjab,Amritsar,31.634,74.8723,275,172.1,231.3,7.0,4,No,Yes,34.97,High Risk
+2023-11-13,Punjab,Amritsar,31.634,74.8723,197,107.5,184.5,7.2,6,Yes,No,58.36,Moderate Risk
+2023-11-14,Punjab,Amritsar,31.634,74.8723,337,203.9,304.6,6.6,4,No,Yes,38.27,High Risk
+2024-01-27,Punjab,Amritsar,31.634,74.8723,311,189.3,297.3,6.2,3,Yes,No,29.09,High Risk
+2024-01-30,Punjab,Amritsar,31.634,74.8723,214,112.1,222.9,7.7,4,No,No,45.44,High Risk
+2024-02-01,Punjab,Amritsar,31.634,74.8723,136,90.1,125.9,7.4,8,No,No,71.38,Moderate Risk
+2024-02-20,Punjab,Amritsar,31.634,74.8723,221,152.7,200.9,7.0,5,Yes,No,48.23,High Risk
+2024-02-20,Punjab,Amritsar,31.634,74.8723,263,155.4,256.0,6.7,3,No,Yes,30.46,High Risk
+2024-02-29,Punjab,Amritsar,31.634,74.8723,283,162.6,249.5,6.9,3,No,Yes,31.06,High Risk
+2024-03-01,Punjab,Amritsar,31.634,74.8723,136,83.3,124.9,7.5,8,No,No,79.78,Moderate Risk
+2024-03-02,Punjab,Amritsar,31.634,74.8723,74,41.1,51.4,7.7,8,No,No,79.89,Low Risk
+2024-03-24,Punjab,Amritsar,31.634,74.8723,217,114.0,218.5,6.8,4,No,No,40.2,High Risk
+2024-03-27,Punjab,Amritsar,31.634,74.8723,198,130.9,204.2,7.7,4,No,No,44.46,Moderate Risk
+2024-04-03,Punjab,Amritsar,31.634,74.8723,123,64.0,124.7,8.1,7,No,No,68.6,Moderate Risk
+2024-04-10,Punjab,Amritsar,31.634,74.8723,141,82.2,125.7,8.3,9,Yes,No,95.14,Moderate Risk
+2023-06-14,Karnataka,Bengaluru,12.9716,77.5946,134,81.2,119.3,7.9,7,No,No,71.71,Moderate Risk
+2023-06-23,Karnataka,Bengaluru,12.9716,77.5946,226,139.1,219.6,7.5,5,No,No,50.93,High Risk
+2023-07-01,Karnataka,Bengaluru,12.9716,77.5946,100,49.9,64.4,8.1,6,No,No,65.22,Low Risk
+2023-07-05,Karnataka,Bengaluru,12.9716,77.5946,148,84.5,120.9,7.6,7,No,No,66.15,Moderate Risk
+2023-07-19,Karnataka,Bengaluru,12.9716,77.5946,269,174.5,251.8,6.5,5,Yes,No,46.12,High Risk
+2023-08-02,Karnataka,Bengaluru,12.9716,77.5946,246,149.2,220.8,7.2,5,Yes,No,51.59,High Risk
+2023-09-14,Karnataka,Bengaluru,12.9716,77.5946,89,55.0,65.8,8.6,7,No,No,78.42,Low Risk
+2023-09-19,Karnataka,Bengaluru,12.9716,77.5946,133,85.2,126.1,7.6,6,No,No,54.96,Moderate Risk
+2023-09-24,Karnataka,Bengaluru,12.9716,77.5946,254,157.4,245.7,7.5,3,Yes,No,35.35,High Risk
+2023-09-25,Karnataka,Bengaluru,12.9716,77.5946,259,168.3,224.0,6.7,3,Yes,No,29.76,High Risk
+2023-10-06,Karnataka,Bengaluru,12.9716,77.5946,58,24.3,51.8,7.9,9,No,No,90.74,Low Risk
+2023-10-07,Karnataka,Bengaluru,12.9716,77.5946,75,46.0,72.2,7.1,7,No,No,64.45,Low Risk
+2023-10-13,Karnataka,Bengaluru,12.9716,77.5946,54,26.8,26.2,8.7,8,No,No,87.57,Low Risk
+2023-10-14,Karnataka,Bengaluru,12.9716,77.5946,257,159.3,246.2,6.2,5,Yes,No,42.85,High Risk
+2023-10-30,Karnataka,Bengaluru,12.9716,77.5946,55,29.7,41.3,8.7,8,No,No,92.18,Low Risk
+2023-10-31,Karnataka,Bengaluru,12.9716,77.5946,257,160.4,249.6,7.0,5,Yes,No,47.83,High Risk
+2023-12-04,Karnataka,Bengaluru,12.9716,77.5946,225,129.5,226.5,7.6,5,No,No,52.56,High Risk
+2023-12-12,Karnataka,Bengaluru,12.9716,77.5946,344,201.0,326.0,6.5,1,No,No,7.83,High Risk
+2023-12-24,Karnataka,Bengaluru,12.9716,77.5946,249,134.3,206.7,6.9,4,Yes,No,35.71,High Risk
+2023-12-31,Karnataka,Bengaluru,12.9716,77.5946,224,119.7,188.1,6.6,6,No,No,52.65,High Risk
+2024-01-17,Karnataka,Bengaluru,12.9716,77.5946,260,160.8,242.0,7.3,4,Yes,No,35.64,High Risk
+2024-01-20,Karnataka,Bengaluru,12.9716,77.5946,287,183.4,253.3,6.9,3,No,Yes,26.95,High Risk
+2024-02-10,Karnataka,Bengaluru,12.9716,77.5946,201,131.8,171.2,7.6,6,No,No,60.94,High Risk
+2024-03-23,Karnataka,Bengaluru,12.9716,77.5946,183,101.4,148.5,7.7,6,No,No,60.72,Moderate Risk
+2024-04-25,Karnataka,Bengaluru,12.9716,77.5946,211,131.8,181.4,6.7,3,No,No,30.39,High Risk
+2024-04-28,Karnataka,Bengaluru,12.9716,77.5946,99,57.8,103.1,7.2,10,No,No,86.38,Low Risk
+2024-05-09,Karnataka,Bengaluru,12.9716,77.5946,215,118.2,199.2,7.0,4,Yes,No,37.04,High Risk
+2023-01-06,Madhya Pradesh,Bhopal,23.2599,77.4126,252,162.6,233.1,7.1,6,Yes,No,58.42,High Risk
+2023-01-11,Madhya Pradesh,Bhopal,23.2599,77.4126,194,119.0,181.6,7.0,6,Yes,No,55.39,Moderate Risk
+2023-01-20,Madhya Pradesh,Bhopal,23.2599,77.4126,334,199.6,291.0,5.7,3,No,Yes,25.96,High Risk
+2023-03-06,Madhya Pradesh,Bhopal,23.2599,77.4126,57,7.2,61.5,7.9,7,No,No,66.49,Low Risk
+2023-04-16,Madhya Pradesh,Bhopal,23.2599,77.4126,193,106.7,199.0,7.6,6,No,No,56.44,Moderate Risk
+2023-06-05,Madhya Pradesh,Bhopal,23.2599,77.4126,198,108.7,188.7,6.7,6,No,No,53.15,Moderate Risk
+2023-06-10,Madhya Pradesh,Bhopal,23.2599,77.4126,65,26.6,58.9,7.8,7,No,No,70.63,Low Risk
+2023-06-28,Madhya Pradesh,Bhopal,23.2599,77.4126,174,114.9,143.9,6.8,6,No,No,53.18,Moderate Risk
+2023-07-16,Madhya Pradesh,Bhopal,23.2599,77.4126,66,44.4,58.4,7.6,8,No,No,78.12,Low Risk
+2023-08-14,Madhya Pradesh,Bhopal,23.2599,77.4126,225,135.8,198.4,7.7,3,Yes,No,30.32,High Risk
+2023-08-19,Madhya Pradesh,Bhopal,23.2599,77.4126,290,174.9,231.2,6.6,4,Yes,No,36.09,High Risk
+2023-09-23,Madhya Pradesh,Bhopal,23.2599,77.4126,113,73.9,87.0,7.2,5,No,No,51.63,Moderate Risk
+2023-10-17,Madhya Pradesh,Bhopal,23.2599,77.4126,94,56.7,93.7,7.7,7,No,No,73.26,Low Risk
+2023-11-02,Madhya Pradesh,Bhopal,23.2599,77.4126,300,166.3,259.3,5.6,3,No,Yes,24.8,High Risk
+2023-11-18,Madhya Pradesh,Bhopal,23.2599,77.4126,336,186.2,274.2,6.7,1,No,Yes,11.21,High Risk
+2024-01-04,Madhya Pradesh,Bhopal,23.2599,77.4126,277,182.5,285.6,7.3,5,Yes,Yes,45.42,High Risk
+2024-01-07,Madhya Pradesh,Bhopal,23.2599,77.4126,356,195.1,314.9,6.3,2,No,Yes,18.48,High Risk
+2024-02-28,Madhya Pradesh,Bhopal,23.2599,77.4126,190,114.8,179.3,7.0,6,No,No,52.09,Moderate Risk
+2024-03-26,Madhya Pradesh,Bhopal,23.2599,77.4126,52,43.3,23.9,7.8,9,No,No,84.53,Low Risk
+2024-04-04,Madhya Pradesh,Bhopal,23.2599,77.4126,97,55.0,79.7,7.7,9,No,No,85.12,Low Risk
+2024-04-07,Madhya Pradesh,Bhopal,23.2599,77.4126,129,62.7,114.8,8.2,6,No,No,66.24,Moderate Risk
+2024-04-18,Madhya Pradesh,Bhopal,23.2599,77.4126,138,80.7,132.2,7.5,7,No,No,65.05,Moderate Risk
+2023-01-11,Odisha,Bhubaneswar,20.2961,85.8245,355,207.9,309.6,5.9,1,No,Yes,11.92,High Risk
+2023-01-28,Odisha,Bhubaneswar,20.2961,85.8245,257,167.9,233.9,6.8,5,Yes,No,44.95,High Risk
+2023-02-20,Odisha,Bhubaneswar,20.2961,85.8245,284,182.8,222.6,6.4,4,No,No,32.1,High Risk
+2023-05-05,Odisha,Bhubaneswar,20.2961,85.8245,220,134.4,205.3,6.7,7,Yes,No,58.3,High Risk
+2023-06-07,Odisha,Bhubaneswar,20.2961,85.8245,86,49.9,88.9,8.0,6,No,No,66.14,Low Risk
+2023-06-20,Odisha,Bhubaneswar,20.2961,85.8245,71,52.0,55.1,7.9,6,No,No,64.14,Low Risk
+2023-06-28,Odisha,Bhubaneswar,20.2961,85.8245,105,60.0,55.5,7.7,7,No,No,72.4,Moderate Risk
+2023-07-07,Odisha,Bhubaneswar,20.2961,85.8245,257,151.7,228.8,6.3,6,No,No,48.01,High Risk
+2023-08-12,Odisha,Bhubaneswar,20.2961,85.8245,269,161.3,237.1,7.0,5,Yes,No,43.66,High Risk
+2023-08-23,Odisha,Bhubaneswar,20.2961,85.8245,160,106.7,136.2,7.2,6,Yes,No,58.02,Moderate Risk
+2023-09-27,Odisha,Bhubaneswar,20.2961,85.8245,204,123.3,193.2,7.4,7,No,No,66.42,High Risk
+2023-10-04,Odisha,Bhubaneswar,20.2961,85.8245,231,135.6,224.2,7.1,4,No,No,38.92,High Risk
+2023-10-14,Odisha,Bhubaneswar,20.2961,85.8245,171,96.3,146.5,7.6,6,Yes,No,56.45,Moderate Risk
+2023-10-15,Odisha,Bhubaneswar,20.2961,85.8245,227,133.6,219.7,6.4,5,Yes,No,44.78,High Risk
+2023-10-21,Odisha,Bhubaneswar,20.2961,85.8245,210,144.8,199.8,7.2,6,No,No,54.33,High Risk
+2023-11-08,Odisha,Bhubaneswar,20.2961,85.8245,248,137.8,244.5,6.9,5,Yes,No,43.59,High Risk
+2023-12-18,Odisha,Bhubaneswar,20.2961,85.8245,386,226.2,351.6,5.7,1,No,Yes,8.02,High Risk
+2024-01-02,Odisha,Bhubaneswar,20.2961,85.8245,356,229.4,355.0,6.1,2,Yes,Yes,17.92,High Risk
+2024-01-25,Odisha,Bhubaneswar,20.2961,85.8245,306,178.7,265.1,6.1,5,No,No,42.85,High Risk
+2024-02-21,Odisha,Bhubaneswar,20.2961,85.8245,150,90.2,113.0,6.9,7,No,No,60.6,Moderate Risk
+2024-02-25,Odisha,Bhubaneswar,20.2961,85.8245,154,104.0,140.3,8.4,6,No,No,67.34,Moderate Risk
+2024-03-08,Odisha,Bhubaneswar,20.2961,85.8245,131,74.3,124.8,7.7,8,No,No,76.04,Moderate Risk
+2024-03-24,Odisha,Bhubaneswar,20.2961,85.8245,221,144.4,201.0,6.2,5,No,No,38.81,High Risk
+2024-03-25,Odisha,Bhubaneswar,20.2961,85.8245,87,43.3,92.6,8.3,9,No,No,97.02,Low Risk
+2024-04-06,Odisha,Bhubaneswar,20.2961,85.8245,102,56.0,111.7,8.2,8,No,No,79.82,Moderate Risk
+2024-04-11,Odisha,Bhubaneswar,20.2961,85.8245,136,71.9,135.0,7.7,7,No,No,69.4,Moderate Risk
+2024-05-06,Odisha,Bhubaneswar,20.2961,85.8245,119,74.3,94.8,6.7,7,No,No,61.05,Moderate Risk
+2023-02-15,Tamil Nadu,Chennai,13.0827,80.2707,246,154.1,224.2,7.1,6,Yes,No,56.45,High Risk
+2023-03-15,Tamil Nadu,Chennai,13.0827,80.2707,241,133.5,216.1,7.1,4,No,No,40.77,High Risk
+2023-03-31,Tamil Nadu,Chennai,13.0827,80.2707,108,70.5,121.4,8.0,6,No,No,66.46,Moderate Risk
+2023-04-25,Tamil Nadu,Chennai,13.0827,80.2707,243,150.9,221.6,7.3,3,No,No,32.04,High Risk
+2023-05-02,Tamil Nadu,Chennai,13.0827,80.2707,119,64.1,110.1,7.2,7,No,No,66.29,Moderate Risk
+2023-05-09,Tamil Nadu,Chennai,13.0827,80.2707,57,29.6,42.4,8.1,8,No,No,85.89,Low Risk
+2023-05-27,Tamil Nadu,Chennai,13.0827,80.2707,161,99.9,126.1,7.9,6,No,No,62.23,Moderate Risk
+2023-05-31,Tamil Nadu,Chennai,13.0827,80.2707,206,133.6,174.9,7.5,6,No,No,62.55,High Risk
+2023-06-07,Tamil Nadu,Chennai,13.0827,80.2707,62,41.1,44.2,7.9,9,No,No,88.47,Low Risk
+2023-06-12,Tamil Nadu,Chennai,13.0827,80.2707,229,139.9,212.4,7.2,4,Yes,No,36.58,High Risk
+2023-06-27,Tamil Nadu,Chennai,13.0827,80.2707,220,118.0,187.4,7.0,4,No,No,33.73,High Risk
+2023-06-30,Tamil Nadu,Chennai,13.0827,80.2707,131,64.7,106.5,7.7,9,No,No,88.43,Moderate Risk
+2023-09-06,Tamil Nadu,Chennai,13.0827,80.2707,213,133.3,181.0,6.5,4,No,No,35.0,High Risk
+2023-09-15,Tamil Nadu,Chennai,13.0827,80.2707,268,161.4,217.0,6.6,5,No,No,43.22,High Risk
+2023-12-19,Tamil Nadu,Chennai,13.0827,80.2707,181,105.2,166.4,7.7,5,No,No,53.66,Moderate Risk
+2024-01-29,Tamil Nadu,Chennai,13.0827,80.2707,259,157.4,221.1,7.1,4,Yes,No,39.21,High Risk
+2024-02-11,Tamil Nadu,Chennai,13.0827,80.2707,156,91.1,146.3,7.4,7,Yes,No,66.45,Moderate Risk
+2024-03-20,Tamil Nadu,Chennai,13.0827,80.2707,294,180.7,277.8,6.5,3,Yes,No,26.79,High Risk
+2024-03-26,Tamil Nadu,Chennai,13.0827,80.2707,94,67.0,125.9,7.7,7,No,No,72.11,Low Risk
+2024-04-27,Tamil Nadu,Chennai,13.0827,80.2707,171,105.6,157.9,7.8,5,No,No,53.74,Moderate Risk
+2023-01-16,Tamil Nadu,Coimbatore,11.0168,76.9558,177,96.5,183.7,7.2,5,No,No,45.42,Moderate Risk
+2023-02-03,Tamil Nadu,Coimbatore,11.0168,76.9558,160,91.6,167.7,7.3,6,Yes,No,54.04,Moderate Risk
+2023-02-13,Tamil Nadu,Coimbatore,11.0168,76.9558,123,90.2,116.1,7.4,7,No,No,66.55,Moderate Risk
+2023-02-28,Tamil Nadu,Coimbatore,11.0168,76.9558,120,76.0,97.2,8.1,8,No,No,84.94,Moderate Risk
+2023-03-03,Tamil Nadu,Coimbatore,11.0168,76.9558,219,123.9,171.6,6.8,7,No,No,58.22,High Risk
+2023-04-28,Tamil Nadu,Coimbatore,11.0168,76.9558,70,39.2,69.0,8.3,7,No,No,72.41,Low Risk
+2023-05-19,Tamil Nadu,Coimbatore,11.0168,76.9558,225,127.7,160.1,6.9,6,Yes,No,56.15,High Risk
+2023-05-26,Tamil Nadu,Coimbatore,11.0168,76.9558,161,97.3,152.0,7.9,6,No,No,66.3,Moderate Risk
+2023-06-20,Tamil Nadu,Coimbatore,11.0168,76.9558,126,80.7,121.1,7.7,7,No,No,68.19,Moderate Risk
+2023-08-02,Tamil Nadu,Coimbatore,11.0168,76.9558,291,184.1,269.0,6.9,5,No,No,45.57,High Risk
+2023-08-04,Tamil Nadu,Coimbatore,11.0168,76.9558,156,100.8,147.8,7.2,6,Yes,No,60.11,Moderate Risk
+2023-08-27,Tamil Nadu,Coimbatore,11.0168,76.9558,105,61.9,91.2,8.1,8,No,No,84.04,Moderate Risk
+2023-09-30,Tamil Nadu,Coimbatore,11.0168,76.9558,118,75.1,111.9,7.6,7,No,No,72.07,Moderate Risk
+2023-12-04,Tamil Nadu,Coimbatore,11.0168,76.9558,210,144.3,198.0,6.9,5,No,No,45.89,High Risk
+2024-02-19,Tamil Nadu,Coimbatore,11.0168,76.9558,284,169.8,230.5,6.8,3,No,Yes,29.66,High Risk
+2024-03-25,Tamil Nadu,Coimbatore,11.0168,76.9558,222,128.8,163.7,6.8,5,Yes,No,43.83,High Risk
+2024-03-26,Tamil Nadu,Coimbatore,11.0168,76.9558,105,53.4,76.5,8.5,7,No,No,79.12,Moderate Risk
+2024-04-01,Tamil Nadu,Coimbatore,11.0168,76.9558,78,23.6,54.2,7.7,9,No,No,91.71,Low Risk
+2024-04-18,Tamil Nadu,Coimbatore,11.0168,76.9558,175,121.9,170.7,7.4,7,Yes,No,70.89,Moderate Risk
+2024-04-19,Tamil Nadu,Coimbatore,11.0168,76.9558,84,40.0,74.5,8.4,9,No,No,91.49,Low Risk
+2024-04-25,Tamil Nadu,Coimbatore,11.0168,76.9558,149,99.1,158.1,7.3,6,No,No,57.61,Moderate Risk
+2023-02-13,Delhi,Delhi,28.6139,77.209,276,157.8,258.8,6.6,2,No,No,19.28,High Risk
+2023-02-25,Delhi,Delhi,28.6139,77.209,167,82.2,145.3,7.7,5,No,No,50.08,Moderate Risk
+2023-03-12,Delhi,Delhi,28.6139,77.209,271,154.9,240.0,6.7,4,Yes,Yes,32.56,High Risk
+2023-04-12,Delhi,Delhi,28.6139,77.209,87,52.6,63.2,8.3,9,No,No,91.79,Low Risk
+2023-04-28,Delhi,Delhi,28.6139,77.209,247,145.0,186.2,6.4,3,No,No,30.41,High Risk
+2023-08-01,Delhi,Delhi,28.6139,77.209,226,127.4,215.0,7.0,5,Yes,No,43.01,High Risk
+2023-08-05,Delhi,Delhi,28.6139,77.209,110,59.7,126.2,8.1,7,No,No,70.31,Moderate Risk
+2023-08-29,Delhi,Delhi,28.6139,77.209,111,92.8,83.2,8.4,8,No,No,88.39,Moderate Risk
+2023-09-06,Delhi,Delhi,28.6139,77.209,240,150.4,220.6,6.9,5,No,No,44.26,High Risk
+2023-09-25,Delhi,Delhi,28.6139,77.209,152,79.7,142.0,8.1,5,No,No,53.33,Moderate Risk
+2023-09-25,Delhi,Delhi,28.6139,77.209,118,71.4,114.3,7.8,7,No,No,66.58,Moderate Risk
+2023-10-07,Delhi,Delhi,28.6139,77.209,106,59.0,90.2,8.1,7,No,No,75.17,Moderate Risk
+2023-11-03,Delhi,Delhi,28.6139,77.209,330,183.7,305.7,5.8,2,Yes,No,18.19,High Risk
+2023-11-12,Delhi,Delhi,28.6139,77.209,195,121.4,168.4,7.5,7,No,No,71.35,Moderate Risk
+2023-12-03,Delhi,Delhi,28.6139,77.209,344,219.3,258.8,6.7,2,Yes,No,23.2,High Risk
+2023-12-12,Delhi,Delhi,28.6139,77.209,335,197.7,301.1,6.2,1,No,Yes,11.82,High Risk
+2024-01-11,Delhi,Delhi,28.6139,77.209,240,136.4,216.6,7.3,4,No,No,43.56,High Risk
+2024-02-09,Delhi,Delhi,28.6139,77.209,76,44.4,77.2,8.0,10,No,No,95.86,Low Risk
+2024-02-17,Delhi,Delhi,28.6139,77.209,227,141.5,174.9,6.9,5,No,No,45.93,High Risk
+2024-02-17,Delhi,Delhi,28.6139,77.209,123,67.4,117.1,7.8,8,No,No,79.79,Moderate Risk
+2024-03-02,Delhi,Delhi,28.6139,77.209,88,58.4,85.5,8.4,8,No,No,86.64,Low Risk
+2023-02-11,Haryana,Faridabad,28.4089,77.3178,147,80.3,123.0,7.5,6,Yes,No,59.4,Moderate Risk
+2023-02-18,Haryana,Faridabad,28.4089,77.3178,196,94.9,173.3,6.9,6,Yes,No,53.26,Moderate Risk
+2023-02-23,Haryana,Faridabad,28.4089,77.3178,187,108.1,157.1,7.8,5,Yes,No,53.55,Moderate Risk
+2023-03-02,Haryana,Faridabad,28.4089,77.3178,237,133.3,221.2,6.7,4,No,No,36.56,High Risk
+2023-03-17,Haryana,Faridabad,28.4089,77.3178,203,134.5,172.1,7.4,6,No,No,59.7,High Risk
+2023-04-25,Haryana,Faridabad,28.4089,77.3178,267,189.1,244.5,6.5,5,No,Yes,46.63,High Risk
+2023-05-03,Haryana,Faridabad,28.4089,77.3178,78,49.7,75.2,8.3,10,No,No,99.31,Low Risk
+2023-07-02,Haryana,Faridabad,28.4089,77.3178,61,44.4,61.5,7.4,8,No,No,71.68,Low Risk
+2023-07-16,Haryana,Faridabad,28.4089,77.3178,191,124.1,174.0,6.8,5,No,No,45.76,Moderate Risk
+2023-07-19,Haryana,Faridabad,28.4089,77.3178,80,47.5,48.3,7.6,7,No,No,71.72,Low Risk
+2023-07-27,Haryana,Faridabad,28.4089,77.3178,246,150.1,237.1,7.0,5,No,No,43.0,High Risk
+2023-08-13,Haryana,Faridabad,28.4089,77.3178,50,31.3,43.2,7.8,9,No,No,87.07,Low Risk
+2023-09-14,Haryana,Faridabad,28.4089,77.3178,107,61.8,101.6,7.3,9,No,No,81.84,Moderate Risk
+2023-10-27,Haryana,Faridabad,28.4089,77.3178,174,90.8,153.8,7.4,5,Yes,No,52.88,Moderate Risk
+2023-12-30,Haryana,Faridabad,28.4089,77.3178,372,226.5,333.6,6.0,1,Yes,Yes,11.2,High Risk
+2024-01-13,Haryana,Faridabad,28.4089,77.3178,298,191.0,264.3,6.8,3,No,Yes,28.22,High Risk
+2024-01-28,Haryana,Faridabad,28.4089,77.3178,209,123.6,167.6,6.5,5,Yes,No,40.44,High Risk
+2024-03-18,Haryana,Faridabad,28.4089,77.3178,118,94.1,109.1,8.5,7,No,No,75.87,Moderate Risk
+2024-03-31,Haryana,Faridabad,28.4089,77.3178,93,54.0,131.6,8.0,7,No,No,71.27,Low Risk
+2024-04-15,Haryana,Faridabad,28.4089,77.3178,134,73.9,128.2,7.5,7,No,No,70.02,Moderate Risk
+2024-04-29,Haryana,Faridabad,28.4089,77.3178,100,54.7,118.7,7.1,9,No,No,77.31,Low Risk
+2023-01-05,Haryana,Gurugram,28.4595,77.0266,178,92.3,139.1,7.1,6,No,No,53.05,Moderate Risk
+2023-01-24,Haryana,Gurugram,28.4595,77.0266,355,195.0,323.5,6.3,2,No,Yes,19.41,High Risk
+2023-02-18,Haryana,Gurugram,28.4595,77.0266,265,161.9,233.1,7.5,4,Yes,Yes,42.82,High Risk
+2023-02-22,Haryana,Gurugram,28.4595,77.0266,221,152.3,169.8,6.8,5,Yes,No,47.0,High Risk
+2023-03-04,Haryana,Gurugram,28.4595,77.0266,111,77.5,113.5,8.6,10,No,No,103.22,Moderate Risk
+2023-03-15,Haryana,Gurugram,28.4595,77.0266,110,52.5,90.7,8.1,7,No,No,77.31,Moderate Risk
+2023-04-04,Haryana,Gurugram,28.4595,77.0266,271,162.8,257.4,6.4,6,No,No,47.16,High Risk
+2023-05-07,Haryana,Gurugram,28.4595,77.0266,204,112.1,165.9,7.4,7,Yes,No,68.41,High Risk
+2023-05-17,Haryana,Gurugram,28.4595,77.0266,141,72.9,137.9,6.9,7,No,No,58.54,Moderate Risk
+2023-08-23,Haryana,Gurugram,28.4595,77.0266,255,141.8,243.4,6.9,4,Yes,No,35.99,High Risk
+2023-08-31,Haryana,Gurugram,28.4595,77.0266,90,55.3,82.3,8.5,6,No,No,70.09,Low Risk
+2023-09-22,Haryana,Gurugram,28.4595,77.0266,156,86.5,148.2,7.7,7,Yes,No,64.73,Moderate Risk
+2023-10-19,Haryana,Gurugram,28.4595,77.0266,231,156.2,231.5,6.9,5,Yes,No,43.11,High Risk
+2023-11-01,Haryana,Gurugram,28.4595,77.0266,293,165.7,258.5,6.7,3,No,Yes,30.11,High Risk
+2023-12-01,Haryana,Gurugram,28.4595,77.0266,352,194.5,325.0,6.0,3,Yes,Yes,25.57,High Risk
+2023-12-03,Haryana,Gurugram,28.4595,77.0266,307,179.4,255.3,6.7,4,Yes,Yes,34.68,High Risk
+2023-12-10,Haryana,Gurugram,28.4595,77.0266,221,128.1,170.6,6.9,3,No,No,26.28,High Risk
+2023-12-18,Haryana,Gurugram,28.4595,77.0266,270,169.2,234.2,6.5,4,No,Yes,33.43,High Risk
+2023-12-19,Haryana,Gurugram,28.4595,77.0266,316,191.0,297.5,6.0,2,Yes,No,15.53,High Risk
+2024-01-20,Haryana,Gurugram,28.4595,77.0266,197,118.8,184.8,7.2,6,Yes,No,53.99,Moderate Risk
+2024-02-15,Haryana,Gurugram,28.4595,77.0266,144,99.7,159.6,7.9,8,No,No,82.23,Moderate Risk
+2024-02-18,Haryana,Gurugram,28.4595,77.0266,102,69.3,74.6,8.2,9,No,No,93.35,Moderate Risk
+2024-03-19,Haryana,Gurugram,28.4595,77.0266,54,34.4,39.6,8.4,7,No,No,74.36,Low Risk
+2024-03-22,Haryana,Gurugram,28.4595,77.0266,78,35.9,91.4,8.0,8,No,No,80.93,Low Risk
+2024-04-06,Haryana,Gurugram,28.4595,77.0266,102,63.6,103.4,7.3,9,No,No,79.43,Moderate Risk
+2024-04-18,Haryana,Gurugram,28.4595,77.0266,108,89.1,116.7,7.6,8,No,No,75.0,Moderate Risk
+2023-02-17,Assam,Guwahati,26.1445,91.7362,122,59.4,124.2,7.4,6,No,No,57.74,Moderate Risk
+2023-02-17,Assam,Guwahati,26.1445,91.7362,240,140.7,208.3,7.1,5,No,No,50.58,High Risk
+2023-03-03,Assam,Guwahati,26.1445,91.7362,79,51.3,70.4,8.3,9,No,No,91.24,Low Risk
+2023-03-23,Assam,Guwahati,26.1445,91.7362,124,87.3,123.1,7.5,6,No,No,55.1,Moderate Risk
+2023-03-23,Assam,Guwahati,26.1445,91.7362,182,128.8,166.0,7.2,7,No,No,62.65,Moderate Risk
+2023-03-27,Assam,Guwahati,26.1445,91.7362,215,118.7,210.2,7.2,4,Yes,No,39.5,High Risk
+2023-04-08,Assam,Guwahati,26.1445,91.7362,205,143.6,189.0,7.4,5,Yes,No,50.19,High Risk
+2023-04-22,Assam,Guwahati,26.1445,91.7362,79,45.6,57.4,7.8,8,No,No,82.44,Low Risk
+2023-04-26,Assam,Guwahati,26.1445,91.7362,97,53.4,78.1,8.1,7,No,No,74.77,Low Risk
+2023-05-27,Assam,Guwahati,26.1445,91.7362,129,72.6,103.2,8.0,7,No,No,67.23,Moderate Risk
+2023-07-17,Assam,Guwahati,26.1445,91.7362,278,164.9,256.9,6.5,4,Yes,No,34.85,High Risk
+2023-07-21,Assam,Guwahati,26.1445,91.7362,260,169.4,244.5,7.2,4,No,No,40.37,High Risk
+2023-07-27,Assam,Guwahati,26.1445,91.7362,51,40.1,26.6,8.2,9,No,No,92.44,Low Risk
+2023-08-03,Assam,Guwahati,26.1445,91.7362,130,66.4,140.6,7.2,8,No,No,75.4,Moderate Risk
+2023-08-14,Assam,Guwahati,26.1445,91.7362,279,158.5,254.0,6.5,5,No,Yes,45.71,High Risk
+2023-08-30,Assam,Guwahati,26.1445,91.7362,248,138.0,238.7,7.4,6,Yes,No,54.17,High Risk
+2023-10-13,Assam,Guwahati,26.1445,91.7362,141,73.1,101.6,6.9,5,No,No,48.24,Moderate Risk
+2023-10-26,Assam,Guwahati,26.1445,91.7362,78,32.1,51.3,7.7,8,No,No,78.74,Low Risk
+2023-10-30,Assam,Guwahati,26.1445,91.7362,289,167.9,241.8,6.5,4,No,Yes,31.72,High Risk
+2023-11-06,Assam,Guwahati,26.1445,91.7362,247,153.4,220.5,6.9,3,Yes,No,32.8,High Risk
+2023-11-28,Assam,Guwahati,26.1445,91.7362,243,147.7,208.9,7.3,4,No,No,39.49,High Risk
+2023-12-03,Assam,Guwahati,26.1445,91.7362,312,194.3,250.1,7.0,3,No,Yes,28.82,High Risk
+2023-12-16,Assam,Guwahati,26.1445,91.7362,225,133.4,209.1,6.7,5,Yes,No,45.56,High Risk
+2023-12-17,Assam,Guwahati,26.1445,91.7362,292,164.4,245.4,6.6,5,Yes,Yes,41.38,High Risk
+2023-12-20,Assam,Guwahati,26.1445,91.7362,364,211.3,326.8,6.4,2,Yes,No,21.64,High Risk
+2023-12-27,Assam,Guwahati,26.1445,91.7362,379,245.9,337.2,6.1,2,Yes,Yes,20.83,High Risk
+2024-01-06,Assam,Guwahati,26.1445,91.7362,164,101.3,140.3,7.6,5,No,No,49.38,Moderate Risk
+2024-01-07,Assam,Guwahati,26.1445,91.7362,322,205.2,289.3,6.5,5,Yes,No,42.12,High Risk
+2024-02-04,Assam,Guwahati,26.1445,91.7362,256,137.5,216.5,6.5,4,No,No,35.46,High Risk
+2024-02-14,Assam,Guwahati,26.1445,91.7362,170,120.0,133.1,6.3,5,Yes,No,40.06,Moderate Risk
+2024-02-28,Assam,Guwahati,26.1445,91.7362,297,174.2,275.2,6.4,4,No,No,37.38,High Risk
+2024-03-10,Assam,Guwahati,26.1445,91.7362,163,110.7,127.3,8.0,5,No,No,49.63,Moderate Risk
+2024-03-20,Assam,Guwahati,26.1445,91.7362,142,71.8,122.2,7.5,7,No,No,67.41,Moderate Risk
+2024-03-22,Assam,Guwahati,26.1445,91.7362,245,148.5,222.0,7.1,5,Yes,No,50.95,High Risk
+2024-04-23,Assam,Guwahati,26.1445,91.7362,105,78.3,95.0,7.9,8,No,No,75.74,Moderate Risk
+2024-05-01,Assam,Guwahati,26.1445,91.7362,174,109.9,161.7,8.0,6,No,No,58.87,Moderate Risk
+2024-05-02,Assam,Guwahati,26.1445,91.7362,127,61.0,108.9,8.1,8,No,No,77.74,Moderate Risk
+2024-05-10,Assam,Guwahati,26.1445,91.7362,119,83.3,103.6,7.3,7,No,No,63.1,Moderate Risk
+2024-05-14,Assam,Guwahati,26.1445,91.7362,135,77.4,125.4,7.8,7,No,No,68.42,Moderate Risk
+2023-01-02,Telangana,Hyderabad,17.385,78.4867,353,211.5,348.6,6.3,3,Yes,Yes,23.72,High Risk
+2023-02-14,Telangana,Hyderabad,17.385,78.4867,194,122.6,180.8,7.9,6,Yes,No,59.33,Moderate Risk
+2023-03-16,Telangana,Hyderabad,17.385,78.4867,70,36.8,65.3,8.1,8,No,No,84.47,Low Risk
+2023-03-20,Telangana,Hyderabad,17.385,78.4867,254,162.0,235.5,6.4,5,No,No,39.36,High Risk
+2023-04-01,Telangana,Hyderabad,17.385,78.4867,287,178.7,267.0,6.5,4,No,No,35.68,High Risk
+2023-04-14,Telangana,Hyderabad,17.385,78.4867,172,109.6,149.9,7.0,6,Yes,No,56.31,Moderate Risk
+2023-04-15,Telangana,Hyderabad,17.385,78.4867,83,53.9,80.0,8.5,8,No,No,87.0,Low Risk
+2023-04-21,Telangana,Hyderabad,17.385,78.4867,273,154.1,217.5,7.0,3,No,Yes,26.72,High Risk
+2023-05-08,Telangana,Hyderabad,17.385,78.4867,163,119.4,156.8,7.2,6,No,No,54.86,Moderate Risk
+2023-05-12,Telangana,Hyderabad,17.385,78.4867,136,75.3,117.6,8.3,6,No,No,68.32,Moderate Risk
+2023-05-14,Telangana,Hyderabad,17.385,78.4867,67,24.8,38.0,8.3,6,No,No,65.89,Low Risk
+2023-07-08,Telangana,Hyderabad,17.385,78.4867,248,149.8,209.7,7.3,5,No,No,51.22,High Risk
+2023-07-15,Telangana,Hyderabad,17.385,78.4867,101,58.9,86.0,7.9,8,No,No,78.27,Moderate Risk
+2023-08-05,Telangana,Hyderabad,17.385,78.4867,283,163.3,260.9,6.5,3,Yes,Yes,30.12,High Risk
+2023-12-04,Telangana,Hyderabad,17.385,78.4867,199,108.6,161.1,7.2,5,No,No,46.82,Moderate Risk
+2023-12-06,Telangana,Hyderabad,17.385,78.4867,341,205.7,327.7,6.7,3,Yes,No,25.9,High Risk
+2023-12-14,Telangana,Hyderabad,17.385,78.4867,264,159.1,249.3,6.9,5,No,Yes,49.1,High Risk
+2023-12-18,Telangana,Hyderabad,17.385,78.4867,307,182.4,284.1,6.9,2,Yes,Yes,21.78,High Risk
+2024-02-07,Telangana,Hyderabad,17.385,78.4867,177,102.1,163.2,7.0,5,Yes,No,46.28,Moderate Risk
+2024-02-17,Telangana,Hyderabad,17.385,78.4867,79,50.7,84.6,7.8,8,No,No,82.83,Low Risk
+2024-03-03,Telangana,Hyderabad,17.385,78.4867,87,63.3,62.7,8.2,7,No,No,70.92,Low Risk
+2024-03-10,Telangana,Hyderabad,17.385,78.4867,172,97.5,171.7,8.3,5,Yes,No,59.82,Moderate Risk
+2024-03-27,Telangana,Hyderabad,17.385,78.4867,140,103.1,138.1,7.5,8,No,No,72.9,Moderate Risk
+2024-04-13,Telangana,Hyderabad,17.385,78.4867,211,109.5,192.3,6.4,5,No,No,42.95,High Risk
+2023-01-12,Manipur,Imphal,24.817,93.9368,386,243.8,333.6,5.9,6,Yes,Yes,44.84,High Risk
+2023-01-13,Manipur,Imphal,24.817,93.9368,309,201.6,290.5,6.7,4,Yes,Yes,37.84,High Risk
+2023-01-22,Manipur,Imphal,24.817,93.9368,329,194.3,305.3,6.3,1,Yes,No,14.95,High Risk
+2023-02-28,Manipur,Imphal,24.817,93.9368,51,28.5,50.1,8.8,9,No,No,103.03,Low Risk
+2023-03-02,Manipur,Imphal,24.817,93.9368,66,34.3,62.6,8.4,7,No,No,77.85,Low Risk
+2023-03-23,Manipur,Imphal,24.817,93.9368,278,164.7,235.4,6.7,4,Yes,Yes,36.37,High Risk
+2023-04-11,Manipur,Imphal,24.817,93.9368,269,148.9,251.2,7.2,4,No,Yes,35.87,High Risk
+2023-04-24,Manipur,Imphal,24.817,93.9368,156,88.1,153.3,7.4,6,Yes,No,60.45,Moderate Risk
+2023-06-07,Manipur,Imphal,24.817,93.9368,195,120.2,174.5,7.3,7,Yes,No,65.11,Moderate Risk
+2023-07-07,Manipur,Imphal,24.817,93.9368,119,68.8,101.4,7.4,8,No,No,76.16,Moderate Risk
+2023-07-10,Manipur,Imphal,24.817,93.9368,264,155.7,215.5,6.9,6,No,No,51.06,High Risk
+2023-07-11,Manipur,Imphal,24.817,93.9368,204,125.8,211.7,7.6,5,No,No,48.76,High Risk
+2023-09-07,Manipur,Imphal,24.817,93.9368,166,115.3,126.2,8.0,7,No,No,68.25,Moderate Risk
+2023-10-08,Manipur,Imphal,24.817,93.9368,221,111.2,196.7,7.6,7,Yes,No,71.5,High Risk
+2023-12-16,Manipur,Imphal,24.817,93.9368,332,190.4,310.5,6.2,3,No,No,23.69,High Risk
+2023-12-26,Manipur,Imphal,24.817,93.9368,301,175.8,273.4,6.7,4,Yes,No,33.01,High Risk
+2023-12-27,Manipur,Imphal,24.817,93.9368,176,94.6,174.8,7.7,7,Yes,No,71.97,Moderate Risk
+2024-01-08,Manipur,Imphal,24.817,93.9368,267,174.1,251.0,7.0,5,Yes,Yes,42.35,High Risk
+2024-01-15,Manipur,Imphal,24.817,93.9368,310,200.0,325.3,6.7,2,Yes,No,22.41,High Risk
+2024-02-13,Manipur,Imphal,24.817,93.9368,55,36.3,51.6,7.7,10,No,No,92.43,Low Risk
+2024-02-28,Manipur,Imphal,24.817,93.9368,222,132.4,197.6,7.0,4,Yes,No,41.59,High Risk
+2024-04-25,Manipur,Imphal,24.817,93.9368,178,99.7,156.3,7.7,6,Yes,No,59.4,Moderate Risk
+2024-04-29,Manipur,Imphal,24.817,93.9368,134,90.9,99.9,6.6,8,No,No,65.98,Moderate Risk
+2023-01-01,Madhya Pradesh,Indore,22.7196,75.8577,353,216.1,311.8,6.5,3,Yes,No,25.36,High Risk
+2023-01-02,Madhya Pradesh,Indore,22.7196,75.8577,374,221.9,326.4,5.8,2,No,No,15.48,High Risk
+2023-01-05,Madhya Pradesh,Indore,22.7196,75.8577,206,126.2,199.6,6.9,4,Yes,No,38.22,High Risk
+2023-01-20,Madhya Pradesh,Indore,22.7196,75.8577,262,175.7,239.8,6.8,4,No,No,39.84,High Risk
+2023-01-28,Madhya Pradesh,Indore,22.7196,75.8577,285,174.5,233.0,6.8,4,Yes,No,32.73,High Risk
+2023-03-09,Madhya Pradesh,Indore,22.7196,75.8577,95,57.5,92.9,7.4,8,No,No,71.52,Low Risk
+2023-03-15,Madhya Pradesh,Indore,22.7196,75.8577,164,90.6,132.2,7.9,8,No,No,80.06,Moderate Risk
+2023-03-17,Madhya Pradesh,Indore,22.7196,75.8577,226,146.8,189.4,7.3,5,No,No,51.88,High Risk
+2023-04-23,Madhya Pradesh,Indore,22.7196,75.8577,61,26.6,38.4,8.6,7,No,No,75.14,Low Risk
+2023-04-29,Madhya Pradesh,Indore,22.7196,75.8577,198,131.0,202.6,6.6,6,Yes,No,50.32,Moderate Risk
+2023-06-10,Madhya Pradesh,Indore,22.7196,75.8577,78,34.2,54.1,8.0,8,No,No,78.29,Low Risk
+2023-06-13,Madhya Pradesh,Indore,22.7196,75.8577,144,111.0,125.1,7.3,7,No,No,67.38,Moderate Risk
+2023-06-25,Madhya Pradesh,Indore,22.7196,75.8577,164,85.2,158.4,7.6,6,No,No,61.84,Moderate Risk
+2023-06-27,Madhya Pradesh,Indore,22.7196,75.8577,166,92.3,137.2,7.5,7,No,No,70.86,Moderate Risk
+2023-07-12,Madhya Pradesh,Indore,22.7196,75.8577,286,172.7,248.0,6.9,1,Yes,Yes,11.82,High Risk
+2023-07-24,Madhya Pradesh,Indore,22.7196,75.8577,101,59.1,106.8,7.5,7,No,No,68.43,Moderate Risk
+2023-08-08,Madhya Pradesh,Indore,22.7196,75.8577,178,105.9,155.4,7.7,7,Yes,No,64.75,Moderate Risk
+2023-09-11,Madhya Pradesh,Indore,22.7196,75.8577,245,162.1,226.5,6.8,5,No,No,48.59,High Risk
+2023-09-11,Madhya Pradesh,Indore,22.7196,75.8577,177,102.2,162.5,7.5,5,No,No,47.15,Moderate Risk
+2023-09-17,Madhya Pradesh,Indore,22.7196,75.8577,53,16.5,61.4,8.4,10,No,No,100.42,Low Risk
+2023-10-13,Madhya Pradesh,Indore,22.7196,75.8577,236,159.0,201.7,6.6,5,Yes,No,40.48,High Risk
+2023-11-03,Madhya Pradesh,Indore,22.7196,75.8577,337,197.1,291.3,6.3,4,Yes,No,30.25,High Risk
+2024-02-02,Madhya Pradesh,Indore,22.7196,75.8577,70,37.4,46.3,8.4,9,No,No,96.46,Low Risk
+2024-02-05,Madhya Pradesh,Indore,22.7196,75.8577,247,160.4,231.0,6.9,4,No,No,33.78,High Risk
+2024-02-18,Madhya Pradesh,Indore,22.7196,75.8577,258,170.5,223.5,7.3,6,Yes,No,58.74,High Risk
+2024-02-20,Madhya Pradesh,Indore,22.7196,75.8577,241,154.3,227.0,6.6,3,Yes,No,27.24,High Risk
+2024-02-29,Madhya Pradesh,Indore,22.7196,75.8577,284,187.5,244.0,6.2,3,No,No,25.53,High Risk
+2024-03-04,Madhya Pradesh,Indore,22.7196,75.8577,213,140.8,219.3,7.5,4,Yes,No,44.41,High Risk
+2024-03-08,Madhya Pradesh,Indore,22.7196,75.8577,217,130.3,185.4,7.4,6,Yes,No,54.17,High Risk
+2024-03-19,Madhya Pradesh,Indore,22.7196,75.8577,162,102.8,170.3,7.4,6,No,No,60.64,Moderate Risk
+2024-03-28,Madhya Pradesh,Indore,22.7196,75.8577,162,103.7,129.3,8.0,6,Yes,No,66.35,Moderate Risk
+2024-04-02,Madhya Pradesh,Indore,22.7196,75.8577,278,172.1,269.4,7.1,4,Yes,Yes,34.79,High Risk
+2024-04-04,Madhya Pradesh,Indore,22.7196,75.8577,107,38.1,110.6,8.2,6,No,No,62.03,Moderate Risk
+2023-01-03,Rajasthan,Jaipur,26.9124,75.7873,207,136.0,193.5,7.1,5,Yes,No,45.59,High Risk
+2023-01-13,Rajasthan,Jaipur,26.9124,75.7873,164,94.6,127.9,7.5,5,No,No,54.03,Moderate Risk
+2023-01-15,Rajasthan,Jaipur,26.9124,75.7873,220,153.0,206.9,6.9,6,Yes,No,53.4,High Risk
+2023-02-09,Rajasthan,Jaipur,26.9124,75.7873,205,111.1,200.3,7.4,5,No,No,46.43,High Risk
+2023-02-15,Rajasthan,Jaipur,26.9124,75.7873,81,47.8,25.1,8.3,8,No,No,80.01,Low Risk
+2023-03-02,Rajasthan,Jaipur,26.9124,75.7873,156,101.5,140.2,7.6,6,Yes,No,59.52,Moderate Risk
+2023-05-23,Rajasthan,Jaipur,26.9124,75.7873,198,127.5,145.8,7.7,8,Yes,No,76.44,Moderate Risk
+2023-07-15,Rajasthan,Jaipur,26.9124,75.7873,107,73.7,118.1,8.0,8,No,No,80.79,Moderate Risk
+2023-07-25,Rajasthan,Jaipur,26.9124,75.7873,112,87.6,114.9,8.7,8,No,No,86.37,Moderate Risk
+2023-07-25,Rajasthan,Jaipur,26.9124,75.7873,206,126.9,180.9,7.2,6,Yes,No,59.45,High Risk
+2023-08-20,Rajasthan,Jaipur,26.9124,75.7873,82,44.4,84.2,7.8,8,No,No,77.23,Low Risk
+2023-08-21,Rajasthan,Jaipur,26.9124,75.7873,127,62.0,117.6,8.1,6,No,No,64.38,Moderate Risk
+2023-08-29,Rajasthan,Jaipur,26.9124,75.7873,116,83.8,95.4,7.0,8,No,No,73.27,Moderate Risk
+2023-09-06,Rajasthan,Jaipur,26.9124,75.7873,221,130.6,188.8,6.3,5,Yes,No,38.55,High Risk
+2023-09-24,Rajasthan,Jaipur,26.9124,75.7873,152,77.5,134.6,7.8,8,Yes,No,81.45,Moderate Risk
+2023-09-27,Rajasthan,Jaipur,26.9124,75.7873,128,66.0,131.0,7.7,8,No,No,74.89,Moderate Risk
+2023-09-27,Rajasthan,Jaipur,26.9124,75.7873,296,179.0,254.7,6.6,3,No,No,25.11,High Risk
+2024-01-21,Rajasthan,Jaipur,26.9124,75.7873,255,162.0,236.3,7.4,3,No,No,32.96,High Risk
+2024-01-22,Rajasthan,Jaipur,26.9124,75.7873,242,147.2,228.4,7.0,6,Yes,No,55.06,High Risk
+2024-01-29,Rajasthan,Jaipur,26.9124,75.7873,322,190.0,306.9,6.3,5,Yes,No,38.03,High Risk
+2024-02-11,Rajasthan,Jaipur,26.9124,75.7873,218,131.8,187.3,6.9,6,Yes,No,55.1,High Risk
+2024-02-26,Rajasthan,Jaipur,26.9124,75.7873,273,180.0,251.4,7.0,2,Yes,Yes,23.9,High Risk
+2024-03-11,Rajasthan,Jaipur,26.9124,75.7873,63,36.1,45.4,8.3,7,No,No,78.3,Low Risk
+2023-01-11,Jharkhand,Jamshedpur,22.8046,86.2029,159,101.0,139.9,7.3,5,Yes,No,48.31,Moderate Risk
+2023-01-17,Jharkhand,Jamshedpur,22.8046,86.2029,314,198.7,289.7,6.6,4,No,No,37.47,High Risk
+2023-01-28,Jharkhand,Jamshedpur,22.8046,86.2029,335,215.4,304.6,7.3,4,Yes,No,37.02,High Risk
+2023-03-05,Jharkhand,Jamshedpur,22.8046,86.2029,248,140.7,251.5,6.8,5,Yes,No,42.22,High Risk
+2023-05-11,Jharkhand,Jamshedpur,22.8046,86.2029,86,26.3,96.9,8.5,6,No,No,65.34,Low Risk
+2023-06-20,Jharkhand,Jamshedpur,22.8046,86.2029,175,107.3,153.8,7.9,6,Yes,No,62.84,Moderate Risk
+2023-07-02,Jharkhand,Jamshedpur,22.8046,86.2029,77,31.5,71.4,8.5,9,No,No,91.53,Low Risk
+2023-07-17,Jharkhand,Jamshedpur,22.8046,86.2029,291,189.7,271.0,6.9,3,Yes,No,30.98,High Risk
+2023-08-22,Jharkhand,Jamshedpur,22.8046,86.2029,173,102.0,156.9,7.4,5,Yes,No,51.45,Moderate Risk
+2023-08-30,Jharkhand,Jamshedpur,22.8046,86.2029,248,174.1,222.9,7.0,4,Yes,No,40.24,High Risk
+2023-09-21,Jharkhand,Jamshedpur,22.8046,86.2029,236,126.5,208.3,7.0,6,No,No,52.37,High Risk
+2023-09-22,Jharkhand,Jamshedpur,22.8046,86.2029,71,48.0,88.5,8.5,9,No,No,94.56,Low Risk
+2023-10-18,Jharkhand,Jamshedpur,22.8046,86.2029,279,164.2,249.9,6.6,5,No,No,42.65,High Risk
+2023-10-22,Jharkhand,Jamshedpur,22.8046,86.2029,244,154.7,216.7,6.9,3,Yes,No,25.69,High Risk
+2023-11-04,Jharkhand,Jamshedpur,22.8046,86.2029,398,253.8,359.3,6.7,1,No,No,8.0,High Risk
+2023-11-23,Jharkhand,Jamshedpur,22.8046,86.2029,313,186.9,268.4,6.9,3,Yes,No,28.77,High Risk
+2023-12-11,Jharkhand,Jamshedpur,22.8046,86.2029,293,188.3,269.6,7.3,3,No,Yes,32.39,High Risk
+2023-12-16,Jharkhand,Jamshedpur,22.8046,86.2029,283,178.4,247.7,7.2,2,No,No,20.63,High Risk
+2024-01-16,Jharkhand,Jamshedpur,22.8046,86.2029,251,162.5,207.5,7.2,5,No,No,48.88,High Risk
+2024-02-01,Jharkhand,Jamshedpur,22.8046,86.2029,191,112.2,167.0,6.3,4,No,No,37.15,Moderate Risk
+2024-02-18,Jharkhand,Jamshedpur,22.8046,86.2029,296,173.2,248.6,7.7,3,Yes,Yes,31.64,High Risk
+2024-02-25,Jharkhand,Jamshedpur,22.8046,86.2029,183,90.9,153.8,7.9,5,Yes,No,51.99,Moderate Risk
+2024-03-08,Jharkhand,Jamshedpur,22.8046,86.2029,127,64.0,96.9,7.7,6,No,No,60.53,Moderate Risk
+2024-03-13,Jharkhand,Jamshedpur,22.8046,86.2029,167,95.0,163.7,7.2,9,Yes,No,79.82,Moderate Risk
+2024-03-24,Jharkhand,Jamshedpur,22.8046,86.2029,80,60.7,57.4,8.4,8,No,No,88.92,Low Risk
+2024-04-13,Jharkhand,Jamshedpur,22.8046,86.2029,233,147.8,181.8,7.1,5,Yes,No,49.98,High Risk
+2024-04-16,Jharkhand,Jamshedpur,22.8046,86.2029,173,90.0,144.7,7.4,8,Yes,No,74.07,Moderate Risk
+2024-05-05,Jharkhand,Jamshedpur,22.8046,86.2029,59,43.0,61.9,8.7,9,No,No,102.52,Low Risk
+2023-01-10,Uttar Pradesh,Kanpur,26.4499,80.3319,157,81.8,124.4,7.1,6,Yes,No,57.71,Moderate Risk
+2023-01-20,Uttar Pradesh,Kanpur,26.4499,80.3319,333,211.6,333.9,6.7,2,No,Yes,16.59,High Risk
+2023-02-22,Uttar Pradesh,Kanpur,26.4499,80.3319,126,62.6,103.5,7.4,7,No,No,65.64,Moderate Risk
+2023-03-02,Uttar Pradesh,Kanpur,26.4499,80.3319,102,54.4,75.4,7.6,9,No,No,85.84,Moderate Risk
+2023-03-26,Uttar Pradesh,Kanpur,26.4499,80.3319,60,38.7,34.7,8.3,8,No,No,86.41,Low Risk
+2023-06-24,Uttar Pradesh,Kanpur,26.4499,80.3319,82,62.6,38.8,8.4,9,No,No,95.15,Low Risk
+2023-06-29,Uttar Pradesh,Kanpur,26.4499,80.3319,157,87.7,141.3,7.5,6,Yes,No,57.45,Moderate Risk
+2023-07-09,Uttar Pradesh,Kanpur,26.4499,80.3319,143,89.2,127.8,7.4,6,Yes,No,57.51,Moderate Risk
+2023-07-24,Uttar Pradesh,Kanpur,26.4499,80.3319,128,61.7,115.1,8.5,7,No,No,74.41,Moderate Risk
+2023-08-13,Uttar Pradesh,Kanpur,26.4499,80.3319,191,111.3,173.8,7.9,6,Yes,No,62.3,Moderate Risk
+2023-08-21,Uttar Pradesh,Kanpur,26.4499,80.3319,147,89.8,138.3,7.6,6,Yes,No,57.36,Moderate Risk
+2023-09-28,Uttar Pradesh,Kanpur,26.4499,80.3319,205,137.5,183.3,6.5,6,No,No,52.83,High Risk
+2023-10-10,Uttar Pradesh,Kanpur,26.4499,80.3319,66,15.6,56.1,8.3,8,No,No,81.6,Low Risk
+2023-10-14,Uttar Pradesh,Kanpur,26.4499,80.3319,120,80.6,119.1,7.6,9,No,No,88.5,Moderate Risk
+2023-12-10,Uttar Pradesh,Kanpur,26.4499,80.3319,186,120.1,158.8,7.8,6,No,No,59.23,Moderate Risk
+2023-12-14,Uttar Pradesh,Kanpur,26.4499,80.3319,308,190.8,287.2,6.3,3,No,Yes,29.56,High Risk
+2024-03-08,Uttar Pradesh,Kanpur,26.4499,80.3319,210,136.6,187.9,7.0,4,Yes,No,40.33,High Risk
+2024-03-22,Uttar Pradesh,Kanpur,26.4499,80.3319,125,87.5,111.6,8.1,7,No,No,69.33,Moderate Risk
+2024-04-15,Uttar Pradesh,Kanpur,26.4499,80.3319,132,72.1,131.6,7.9,6,No,No,60.98,Moderate Risk
+2024-04-22,Uttar Pradesh,Kanpur,26.4499,80.3319,166,81.5,133.5,8.3,6,No,No,67.62,Moderate Risk
+2024-05-02,Uttar Pradesh,Kanpur,26.4499,80.3319,177,110.6,161.0,7.5,7,Yes,No,63.56,Moderate Risk
+2023-01-08,Kerala,Kochi,9.9312,76.2673,165,108.9,143.0,7.2,7,No,No,67.98,Moderate Risk
+2023-01-22,Kerala,Kochi,9.9312,76.2673,241,148.6,207.1,6.8,5,No,No,46.93,High Risk
+2023-02-05,Kerala,Kochi,9.9312,76.2673,262,147.4,222.4,7.0,4,Yes,Yes,38.15,High Risk
+2023-02-20,Kerala,Kochi,9.9312,76.2673,85,50.5,83.2,7.8,7,No,No,74.4,Low Risk
+2023-03-15,Kerala,Kochi,9.9312,76.2673,255,162.4,246.2,7.3,4,Yes,No,38.17,High Risk
+2023-04-09,Kerala,Kochi,9.9312,76.2673,202,139.9,188.9,6.8,6,No,No,53.68,High Risk
+2023-04-11,Kerala,Kochi,9.9312,76.2673,225,129.0,181.7,6.9,5,No,No,43.22,High Risk
+2023-04-24,Kerala,Kochi,9.9312,76.2673,71,45.8,61.4,8.0,10,No,No,96.45,Low Risk
+2023-06-11,Kerala,Kochi,9.9312,76.2673,79,45.4,61.9,8.1,8,No,No,81.57,Low Risk
+2023-06-26,Kerala,Kochi,9.9312,76.2673,226,135.0,207.1,6.9,3,Yes,No,32.01,High Risk
+2023-06-29,Kerala,Kochi,9.9312,76.2673,110,63.6,101.5,7.7,7,No,No,66.4,Moderate Risk
+2023-07-01,Kerala,Kochi,9.9312,76.2673,174,107.6,175.9,7.9,7,No,No,67.23,Moderate Risk
+2023-07-05,Kerala,Kochi,9.9312,76.2673,112,63.1,109.7,7.0,8,No,No,68.8,Moderate Risk
+2023-07-08,Kerala,Kochi,9.9312,76.2673,65,52.7,67.6,8.8,8,No,No,93.65,Low Risk
+2023-07-14,Kerala,Kochi,9.9312,76.2673,145,107.6,125.7,7.4,6,Yes,No,58.94,Moderate Risk
+2023-09-15,Kerala,Kochi,9.9312,76.2673,113,71.9,90.1,7.2,5,No,No,50.48,Moderate Risk
+2023-10-22,Kerala,Kochi,9.9312,76.2673,162,93.0,166.2,7.6,7,No,No,69.99,Moderate Risk
+2023-10-27,Kerala,Kochi,9.9312,76.2673,189,98.3,156.6,7.3,5,Yes,No,49.75,Moderate Risk
+2023-10-30,Kerala,Kochi,9.9312,76.2673,87,46.3,75.4,7.8,9,No,No,90.31,Low Risk
+2023-11-08,Kerala,Kochi,9.9312,76.2673,310,188.2,279.2,6.6,3,No,Yes,23.98,High Risk
+2023-12-21,Kerala,Kochi,9.9312,76.2673,265,165.4,247.8,6.8,3,No,Yes,29.34,High Risk
+2024-01-07,Kerala,Kochi,9.9312,76.2673,227,135.5,191.4,6.9,4,Yes,No,36.76,High Risk
+2024-01-14,Kerala,Kochi,9.9312,76.2673,327,194.9,281.1,6.2,2,Yes,Yes,22.09,High Risk
+2024-01-22,Kerala,Kochi,9.9312,76.2673,158,100.2,150.5,7.2,7,Yes,No,65.59,Moderate Risk
+2024-01-26,Kerala,Kochi,9.9312,76.2673,276,171.1,248.8,6.9,4,No,Yes,37.18,High Risk
+2024-01-30,Kerala,Kochi,9.9312,76.2673,349,212.5,290.4,6.2,4,Yes,Yes,31.41,High Risk
+2024-03-09,Kerala,Kochi,9.9312,76.2673,200,138.7,185.9,7.0,5,No,No,46.01,Moderate Risk
+2024-04-20,Kerala,Kochi,9.9312,76.2673,110,71.7,91.0,8.1,9,No,No,88.11,Moderate Risk
+2024-04-25,Kerala,Kochi,9.9312,76.2673,51,26.2,67.5,7.6,8,No,No,79.13,Low Risk
+2024-05-02,Kerala,Kochi,9.9312,76.2673,166,102.3,183.1,7.1,8,No,No,73.79,Moderate Risk
+2024-05-07,Kerala,Kochi,9.9312,76.2673,77,32.4,92.4,8.0,9,No,No,88.67,Low Risk
+2023-02-01,West Bengal,Kolkata,22.5726,88.3639,127,73.5,110.0,7.8,8,No,No,79.05,Moderate Risk
+2023-02-23,West Bengal,Kolkata,22.5726,88.3639,227,138.5,198.8,7.0,6,Yes,No,53.02,High Risk
+2023-03-28,West Bengal,Kolkata,22.5726,88.3639,63,47.6,66.4,8.0,8,No,No,83.39,Low Risk
+2023-04-27,West Bengal,Kolkata,22.5726,88.3639,147,90.9,158.8,7.4,7,No,No,65.5,Moderate Risk
+2023-05-17,West Bengal,Kolkata,22.5726,88.3639,158,81.8,136.6,7.1,6,Yes,No,58.39,Moderate Risk
+2023-06-06,West Bengal,Kolkata,22.5726,88.3639,69,35.9,58.0,8.7,9,No,No,104.44,Low Risk
+2023-06-30,West Bengal,Kolkata,22.5726,88.3639,137,76.2,113.8,8.0,8,No,No,85.03,Moderate Risk
+2023-07-04,West Bengal,Kolkata,22.5726,88.3639,118,74.8,98.0,8.3,7,No,No,70.36,Moderate Risk
+2023-07-21,West Bengal,Kolkata,22.5726,88.3639,139,76.2,97.0,7.4,5,No,No,50.88,Moderate Risk
+2023-08-04,West Bengal,Kolkata,22.5726,88.3639,254,164.3,256.3,7.2,6,Yes,No,52.92,High Risk
+2023-08-15,West Bengal,Kolkata,22.5726,88.3639,51,40.7,53.7,8.2,8,No,No,85.29,Low Risk
+2023-08-22,West Bengal,Kolkata,22.5726,88.3639,100,42.0,84.7,7.8,8,No,No,77.39,Low Risk
+2023-09-19,West Bengal,Kolkata,22.5726,88.3639,66,34.0,49.5,7.8,9,No,No,87.96,Low Risk
+2023-10-03,West Bengal,Kolkata,22.5726,88.3639,189,125.0,157.9,7.5,6,No,No,58.56,Moderate Risk
+2023-10-16,West Bengal,Kolkata,22.5726,88.3639,287,170.4,241.6,7.2,4,Yes,No,38.39,High Risk
+2023-11-04,West Bengal,Kolkata,22.5726,88.3639,310,183.2,264.5,6.8,3,Yes,Yes,24.94,High Risk
+2023-12-14,West Bengal,Kolkata,22.5726,88.3639,189,125.7,145.0,8.0,6,Yes,No,58.69,Moderate Risk
+2023-12-20,West Bengal,Kolkata,22.5726,88.3639,269,148.3,233.4,6.4,4,Yes,No,33.35,High Risk
+2024-01-21,West Bengal,Kolkata,22.5726,88.3639,308,180.6,296.1,6.7,5,Yes,Yes,41.36,High Risk
+2024-03-21,West Bengal,Kolkata,22.5726,88.3639,170,105.0,156.9,7.4,6,Yes,No,56.83,Moderate Risk
+2024-04-03,West Bengal,Kolkata,22.5726,88.3639,162,111.7,130.8,6.9,5,No,No,46.06,Moderate Risk
+2024-04-05,West Bengal,Kolkata,22.5726,88.3639,286,173.2,283.4,6.6,4,Yes,Yes,38.0,High Risk
+2024-04-08,West Bengal,Kolkata,22.5726,88.3639,162,87.7,172.0,7.9,6,No,No,61.53,Moderate Risk
+2024-05-02,West Bengal,Kolkata,22.5726,88.3639,51,45.2,72.9,8.5,9,No,No,97.41,Low Risk
+2023-01-18,Uttar Pradesh,Lucknow,26.8467,80.9462,206,111.2,188.0,7.1,5,Yes,No,46.64,High Risk
+2023-02-22,Uttar Pradesh,Lucknow,26.8467,80.9462,109,70.9,79.0,8.8,9,No,No,101.75,Moderate Risk
+2023-02-23,Uttar Pradesh,Lucknow,26.8467,80.9462,298,173.6,275.5,6.1,4,Yes,Yes,35.07,High Risk
+2023-03-13,Uttar Pradesh,Lucknow,26.8467,80.9462,204,118.2,166.6,7.0,7,No,No,60.68,High Risk
+2023-03-20,Uttar Pradesh,Lucknow,26.8467,80.9462,180,117.6,167.1,7.3,6,Yes,No,57.52,Moderate Risk
+2023-03-27,Uttar Pradesh,Lucknow,26.8467,80.9462,117,69.1,112.1,8.1,7,No,No,71.05,Moderate Risk
+2023-03-28,Uttar Pradesh,Lucknow,26.8467,80.9462,215,127.9,190.7,7.0,3,Yes,No,29.25,High Risk
+2023-04-11,Uttar Pradesh,Lucknow,26.8467,80.9462,100,66.0,81.2,7.8,8,No,No,75.77,Low Risk
+2023-04-16,Uttar Pradesh,Lucknow,26.8467,80.9462,167,97.7,135.8,7.9,5,No,No,57.15,Moderate Risk
+2023-05-02,Uttar Pradesh,Lucknow,26.8467,80.9462,141,72.5,150.7,7.3,6,Yes,No,55.35,Moderate Risk
+2023-06-01,Uttar Pradesh,Lucknow,26.8467,80.9462,98,66.3,77.7,8.2,7,No,No,73.68,Low Risk
+2023-07-26,Uttar Pradesh,Lucknow,26.8467,80.9462,144,82.0,134.5,7.3,5,Yes,No,45.24,Moderate Risk
+2023-07-29,Uttar Pradesh,Lucknow,26.8467,80.9462,269,157.8,279.7,7.1,4,No,No,40.25,High Risk
+2023-08-06,Uttar Pradesh,Lucknow,26.8467,80.9462,111,53.3,101.1,8.4,7,No,No,72.34,Moderate Risk
+2023-09-13,Uttar Pradesh,Lucknow,26.8467,80.9462,153,77.6,160.2,7.4,6,No,No,59.52,Moderate Risk
+2023-09-21,Uttar Pradesh,Lucknow,26.8467,80.9462,108,67.7,94.4,6.9,5,No,No,47.56,Moderate Risk
+2023-09-25,Uttar Pradesh,Lucknow,26.8467,80.9462,211,124.1,178.4,7.7,7,No,No,64.52,High Risk
+2023-10-10,Uttar Pradesh,Lucknow,26.8467,80.9462,76,45.7,90.2,7.9,10,No,No,95.03,Low Risk
+2023-10-19,Uttar Pradesh,Lucknow,26.8467,80.9462,270,163.4,206.7,7.0,5,No,Yes,43.67,High Risk
+2023-10-29,Uttar Pradesh,Lucknow,26.8467,80.9462,153,78.9,141.2,7.5,6,No,No,59.06,Moderate Risk
+2023-10-31,Uttar Pradesh,Lucknow,26.8467,80.9462,243,141.3,218.4,6.5,3,Yes,No,28.22,High Risk
+2023-11-24,Uttar Pradesh,Lucknow,26.8467,80.9462,327,208.9,302.7,6.3,5,No,Yes,44.56,High Risk
+2023-12-10,Uttar Pradesh,Lucknow,26.8467,80.9462,280,164.3,255.2,6.4,6,No,Yes,46.96,High Risk
+2024-01-22,Uttar Pradesh,Lucknow,26.8467,80.9462,399,229.4,366.9,6.4,2,Yes,No,16.7,High Risk
+2024-01-24,Uttar Pradesh,Lucknow,26.8467,80.9462,337,214.1,313.9,6.5,4,Yes,Yes,33.95,High Risk
+2024-02-09,Uttar Pradesh,Lucknow,26.8467,80.9462,297,172.5,254.8,6.0,1,No,No,10.31,High Risk
+2024-03-20,Uttar Pradesh,Lucknow,26.8467,80.9462,192,111.1,190.1,6.6,5,No,No,45.38,Moderate Risk
+2024-03-20,Uttar Pradesh,Lucknow,26.8467,80.9462,174,89.3,153.3,7.3,7,Yes,No,62.14,Moderate Risk
+2024-03-31,Uttar Pradesh,Lucknow,26.8467,80.9462,238,150.5,237.2,7.4,4,No,No,41.61,High Risk
+2024-04-11,Uttar Pradesh,Lucknow,26.8467,80.9462,173,78.8,132.7,8.3,6,No,No,60.36,Moderate Risk
+2024-05-14,Uttar Pradesh,Lucknow,26.8467,80.9462,91,36.5,84.8,7.5,7,No,No,65.05,Low Risk
+2023-01-01,Punjab,Ludhiana,30.901,75.8573,388,243.7,363.1,5.9,2,No,Yes,20.67,High Risk
+2023-01-08,Punjab,Ludhiana,30.901,75.8573,178,96.9,181.5,7.7,7,Yes,No,70.88,Moderate Risk
+2023-01-25,Punjab,Ludhiana,30.901,75.8573,290,167.9,258.2,6.7,4,No,Yes,38.08,High Risk
+2023-02-05,Punjab,Ludhiana,30.901,75.8573,222,135.5,171.9,7.4,5,No,No,51.7,High Risk
+2023-02-15,Punjab,Ludhiana,30.901,75.8573,99,76.9,83.2,7.8,10,No,No,93.45,Low Risk
+2023-03-04,Punjab,Ludhiana,30.901,75.8573,122,69.9,112.9,7.5,7,No,No,65.06,Moderate Risk
+2023-03-19,Punjab,Ludhiana,30.901,75.8573,141,89.5,122.9,7.4,8,No,No,73.32,Moderate Risk
+2023-04-22,Punjab,Ludhiana,30.901,75.8573,53,39.8,49.9,8.9,8,No,No,94.54,Low Risk
+2023-04-23,Punjab,Ludhiana,30.901,75.8573,106,54.9,95.2,7.9,10,No,No,94.71,Moderate Risk
+2023-05-08,Punjab,Ludhiana,30.901,75.8573,69,30.8,50.3,8.2,7,No,No,71.45,Low Risk
+2023-07-02,Punjab,Ludhiana,30.901,75.8573,299,211.9,250.4,5.9,5,No,No,42.21,High Risk
+2023-07-16,Punjab,Ludhiana,30.901,75.8573,263,156.4,225.3,7.1,4,Yes,Yes,41.73,High Risk
+2023-07-19,Punjab,Ludhiana,30.901,75.8573,74,47.1,77.6,7.9,8,No,No,82.18,Low Risk
+2023-07-30,Punjab,Ludhiana,30.901,75.8573,195,110.8,167.2,7.6,7,No,No,65.66,Moderate Risk
+2023-08-24,Punjab,Ludhiana,30.901,75.8573,176,108.0,177.2,7.7,7,Yes,No,68.98,Moderate Risk
+2023-09-25,Punjab,Ludhiana,30.901,75.8573,179,115.7,154.7,7.3,6,No,No,60.27,Moderate Risk
+2023-11-10,Punjab,Ludhiana,30.901,75.8573,171,123.4,143.6,8.1,6,Yes,No,66.09,Moderate Risk
+2023-11-30,Punjab,Ludhiana,30.901,75.8573,345,208.0,312.7,5.8,3,No,Yes,27.07,High Risk
+2023-12-03,Punjab,Ludhiana,30.901,75.8573,258,150.7,240.1,6.6,2,No,No,20.76,High Risk
+2023-12-23,Punjab,Ludhiana,30.901,75.8573,206,112.7,169.1,7.5,4,No,No,42.49,High Risk
+2024-02-23,Punjab,Ludhiana,30.901,75.8573,199,121.9,179.1,7.1,6,No,No,55.26,Moderate Risk
+2024-03-01,Punjab,Ludhiana,30.901,75.8573,74,41.4,66.1,8.3,8,No,No,80.63,Low Risk
+2024-03-04,Punjab,Ludhiana,30.901,75.8573,124,80.8,113.4,7.7,6,No,No,57.33,Moderate Risk
+2024-04-05,Punjab,Ludhiana,30.901,75.8573,241,148.2,233.2,6.6,4,No,No,36.36,High Risk
+2024-04-14,Punjab,Ludhiana,30.901,75.8573,299,181.7,269.4,6.2,5,Yes,Yes,39.87,High Risk
+2023-01-24,Maharashtra,Mumbai,19.076,72.8777,337,188.8,314.2,6.9,5,No,Yes,48.49,High Risk
+2023-01-27,Maharashtra,Mumbai,19.076,72.8777,344,212.9,308.1,7.1,2,Yes,Yes,17.44,High Risk
+2023-04-18,Maharashtra,Mumbai,19.076,72.8777,75,28.8,62.6,8.5,8,No,No,84.73,Low Risk
+2023-05-01,Maharashtra,Mumbai,19.076,72.8777,114,70.2,86.8,7.9,8,No,No,82.92,Moderate Risk
+2023-05-20,Maharashtra,Mumbai,19.076,72.8777,195,112.9,185.2,7.3,8,Yes,No,76.75,Moderate Risk
+2023-06-06,Maharashtra,Mumbai,19.076,72.8777,101,62.3,70.2,7.7,8,No,No,81.25,Moderate Risk
+2023-10-19,Maharashtra,Mumbai,19.076,72.8777,101,68.2,92.2,8.8,7,No,No,74.57,Moderate Risk
+2023-10-21,Maharashtra,Mumbai,19.076,72.8777,179,91.8,119.3,7.4,7,Yes,No,64.29,Moderate Risk
+2023-10-25,Maharashtra,Mumbai,19.076,72.8777,166,87.4,174.8,6.8,7,No,No,59.96,Moderate Risk
+2023-11-08,Maharashtra,Mumbai,19.076,72.8777,328,178.6,283.8,6.4,3,Yes,No,27.65,High Risk
+2023-12-07,Maharashtra,Mumbai,19.076,72.8777,298,161.5,261.5,6.3,5,No,Yes,38.42,High Risk
+2023-12-13,Maharashtra,Mumbai,19.076,72.8777,293,174.3,244.7,6.9,2,No,Yes,18.04,High Risk
+2023-12-25,Maharashtra,Mumbai,19.076,72.8777,286,175.2,258.1,6.9,3,No,Yes,28.43,High Risk
+2023-12-25,Maharashtra,Mumbai,19.076,72.8777,217,139.8,167.9,7.1,4,No,No,38.65,High Risk
+2023-12-25,Maharashtra,Mumbai,19.076,72.8777,247,137.3,218.5,6.8,5,Yes,No,45.4,High Risk
+2024-02-26,Maharashtra,Mumbai,19.076,72.8777,121,73.9,112.5,7.3,6,No,No,58.62,Moderate Risk
+2024-03-11,Maharashtra,Mumbai,19.076,72.8777,185,114.6,196.7,7.3,6,No,No,56.7,Moderate Risk
+2024-04-16,Maharashtra,Mumbai,19.076,72.8777,247,156.2,204.6,6.9,6,No,No,50.21,High Risk
+2024-04-20,Maharashtra,Mumbai,19.076,72.8777,157,76.8,150.0,7.5,7,Yes,No,65.73,Moderate Risk
+2024-04-28,Maharashtra,Mumbai,19.076,72.8777,228,143.9,218.0,6.7,4,No,No,33.86,High Risk
+2024-05-01,Maharashtra,Mumbai,19.076,72.8777,73,49.5,90.1,7.9,8,No,No,78.95,Low Risk
+2023-01-09,Karnataka,Mysuru,12.2958,76.6394,181,104.8,180.6,7.6,5,Yes,No,51.58,Moderate Risk
+2023-01-11,Karnataka,Mysuru,12.2958,76.6394,383,225.2,361.0,6.6,1,Yes,No,13.19,High Risk
+2023-02-15,Karnataka,Mysuru,12.2958,76.6394,244,140.8,234.8,6.6,3,No,No,27.82,High Risk
+2023-02-19,Karnataka,Mysuru,12.2958,76.6394,151,102.9,97.8,7.4,6,No,No,57.62,Moderate Risk
+2023-03-04,Karnataka,Mysuru,12.2958,76.6394,244,145.5,227.8,7.4,5,No,No,44.66,High Risk
+2023-03-06,Karnataka,Mysuru,12.2958,76.6394,126,72.1,84.0,7.5,7,No,No,64.35,Moderate Risk
+2023-03-16,Karnataka,Mysuru,12.2958,76.6394,193,111.3,161.4,7.0,4,No,No,33.82,Moderate Risk
+2023-03-24,Karnataka,Mysuru,12.2958,76.6394,84,49.4,87.3,7.3,8,No,No,76.25,Low Risk
+2023-04-11,Karnataka,Mysuru,12.2958,76.6394,295,195.1,243.4,5.9,4,Yes,Yes,29.96,High Risk
+2023-04-19,Karnataka,Mysuru,12.2958,76.6394,69,46.7,67.5,8.8,8,No,No,90.75,Low Risk
+2023-04-28,Karnataka,Mysuru,12.2958,76.6394,131,84.8,133.5,7.1,10,No,No,85.44,Moderate Risk
+2023-04-29,Karnataka,Mysuru,12.2958,76.6394,205,114.3,173.7,6.9,6,Yes,No,50.07,High Risk
+2023-06-09,Karnataka,Mysuru,12.2958,76.6394,163,105.9,132.1,7.7,7,No,No,66.7,Moderate Risk
+2023-06-10,Karnataka,Mysuru,12.2958,76.6394,63,42.2,40.7,8.0,8,No,No,78.77,Low Risk
+2023-06-15,Karnataka,Mysuru,12.2958,76.6394,202,127.7,181.9,7.1,7,No,No,59.48,High Risk
+2023-07-03,Karnataka,Mysuru,12.2958,76.6394,63,27.5,72.6,7.5,8,No,No,75.06,Low Risk
+2023-08-10,Karnataka,Mysuru,12.2958,76.6394,215,119.2,239.4,6.7,5,No,No,43.41,High Risk
+2023-09-30,Karnataka,Mysuru,12.2958,76.6394,168,101.1,167.3,7.2,6,Yes,No,60.28,Moderate Risk
+2023-10-02,Karnataka,Mysuru,12.2958,76.6394,206,100.1,190.4,7.4,7,Yes,No,63.88,High Risk
+2023-10-07,Karnataka,Mysuru,12.2958,76.6394,238,138.7,204.9,7.2,5,No,No,44.24,High Risk
+2023-11-04,Karnataka,Mysuru,12.2958,76.6394,254,141.5,226.3,6.9,5,Yes,No,45.76,High Risk
+2023-11-08,Karnataka,Mysuru,12.2958,76.6394,326,193.6,293.5,6.9,2,No,Yes,24.02,High Risk
+2023-12-23,Karnataka,Mysuru,12.2958,76.6394,344,223.6,308.3,6.1,3,No,Yes,23.21,High Risk
+2024-01-04,Karnataka,Mysuru,12.2958,76.6394,174,100.3,155.6,7.6,7,No,No,67.79,Moderate Risk
+2024-01-13,Karnataka,Mysuru,12.2958,76.6394,390,230.3,333.4,6.4,3,Yes,No,24.87,High Risk
+2024-02-19,Karnataka,Mysuru,12.2958,76.6394,118,86.8,101.9,7.8,6,No,No,61.49,Moderate Risk
+2024-02-22,Karnataka,Mysuru,12.2958,76.6394,162,106.1,129.0,7.2,6,No,No,58.84,Moderate Risk
+2024-02-29,Karnataka,Mysuru,12.2958,76.6394,95,57.2,95.3,8.0,7,No,No,74.37,Low Risk
+2024-03-27,Karnataka,Mysuru,12.2958,76.6394,167,102.4,170.8,7.5,6,No,No,56.12,Moderate Risk
+2024-04-11,Karnataka,Mysuru,12.2958,76.6394,276,168.0,251.9,6.6,6,Yes,Yes,53.55,High Risk
+2024-04-11,Karnataka,Mysuru,12.2958,76.6394,260,151.6,236.1,7.0,4,No,No,39.48,High Risk
+2024-04-20,Karnataka,Mysuru,12.2958,76.6394,249,152.6,211.7,7.2,6,No,No,56.23,High Risk
+2023-01-31,Maharashtra,Nagpur,21.1458,79.0882,227,132.5,213.8,7.1,5,Yes,No,44.56,High Risk
+2023-02-08,Maharashtra,Nagpur,21.1458,79.0882,269,155.2,241.0,6.0,5,No,Yes,41.85,High Risk
+2023-03-06,Maharashtra,Nagpur,21.1458,79.0882,69,34.7,58.7,7.7,6,No,No,57.56,Low Risk
+2023-03-11,Maharashtra,Nagpur,21.1458,79.0882,55,23.6,56.3,8.3,8,No,No,83.98,Low Risk
+2023-03-18,Maharashtra,Nagpur,21.1458,79.0882,81,58.6,75.3,8.7,10,No,No,104.4,Low Risk
+2023-03-19,Maharashtra,Nagpur,21.1458,79.0882,265,170.4,257.1,5.7,5,Yes,Yes,35.31,High Risk
+2023-04-06,Maharashtra,Nagpur,21.1458,79.0882,291,186.3,256.4,6.4,3,No,Yes,23.73,High Risk
+2023-04-10,Maharashtra,Nagpur,21.1458,79.0882,80,39.7,93.3,8.2,9,No,No,88.39,Low Risk
+2023-04-11,Maharashtra,Nagpur,21.1458,79.0882,210,119.4,183.1,7.3,5,Yes,No,52.52,High Risk
+2023-04-20,Maharashtra,Nagpur,21.1458,79.0882,118,88.6,99.3,7.5,8,No,No,73.24,Moderate Risk
+2023-04-30,Maharashtra,Nagpur,21.1458,79.0882,174,128.0,170.7,7.1,6,No,No,56.76,Moderate Risk
+2023-05-06,Maharashtra,Nagpur,21.1458,79.0882,92,54.0,81.7,7.5,8,No,No,77.67,Low Risk
+2023-05-31,Maharashtra,Nagpur,21.1458,79.0882,172,109.5,144.3,8.1,4,Yes,No,45.16,Moderate Risk
+2023-06-09,Maharashtra,Nagpur,21.1458,79.0882,215,126.8,196.9,7.1,6,Yes,No,58.92,High Risk
+2023-06-12,Maharashtra,Nagpur,21.1458,79.0882,92,68.4,80.6,8.4,8,No,No,85.89,Low Risk
+2023-07-11,Maharashtra,Nagpur,21.1458,79.0882,60,35.4,45.1,8.7,8,No,No,84.63,Low Risk
+2023-08-05,Maharashtra,Nagpur,21.1458,79.0882,115,60.7,96.5,7.6,6,No,No,55.46,Moderate Risk
+2023-08-14,Maharashtra,Nagpur,21.1458,79.0882,202,120.2,182.6,7.7,5,Yes,No,51.96,High Risk
+2023-08-19,Maharashtra,Nagpur,21.1458,79.0882,93,68.4,96.9,7.6,8,No,No,81.69,Low Risk
+2023-08-20,Maharashtra,Nagpur,21.1458,79.0882,154,90.1,153.0,6.8,8,Yes,No,68.07,Moderate Risk
+2023-10-11,Maharashtra,Nagpur,21.1458,79.0882,246,148.0,236.9,7.0,5,No,No,50.08,High Risk
+2023-10-30,Maharashtra,Nagpur,21.1458,79.0882,136,100.3,122.9,7.3,6,No,No,53.94,Moderate Risk
+2023-11-09,Maharashtra,Nagpur,21.1458,79.0882,198,119.2,163.2,7.6,5,Yes,No,50.13,Moderate Risk
+2023-11-09,Maharashtra,Nagpur,21.1458,79.0882,230,138.5,194.7,7.7,3,Yes,No,34.07,High Risk
+2023-12-29,Maharashtra,Nagpur,21.1458,79.0882,194,127.1,192.1,7.8,6,Yes,No,63.68,Moderate Risk
+2024-01-28,Maharashtra,Nagpur,21.1458,79.0882,393,247.8,354.9,6.2,2,Yes,No,18.21,High Risk
+2024-02-01,Maharashtra,Nagpur,21.1458,79.0882,237,134.7,229.0,7.6,5,Yes,No,47.6,High Risk
+2024-02-19,Maharashtra,Nagpur,21.1458,79.0882,142,93.1,118.2,7.6,9,Yes,No,86.75,Moderate Risk
+2024-02-21,Maharashtra,Nagpur,21.1458,79.0882,147,91.6,161.0,7.7,7,No,No,67.1,Moderate Risk
+2024-03-15,Maharashtra,Nagpur,21.1458,79.0882,67,56.8,55.3,8.5,9,No,No,93.75,Low Risk
+2024-03-21,Maharashtra,Nagpur,21.1458,79.0882,96,31.4,67.0,8.1,5,No,No,58.17,Low Risk
+2024-04-03,Maharashtra,Nagpur,21.1458,79.0882,238,146.0,204.5,6.3,5,Yes,No,40.69,High Risk
+2024-04-10,Maharashtra,Nagpur,21.1458,79.0882,200,115.6,177.6,8.1,7,No,No,71.18,Moderate Risk
+2024-05-05,Maharashtra,Nagpur,21.1458,79.0882,52,29.7,40.7,7.9,9,No,No,92.55,Low Risk
+2023-03-21,Maharashtra,Nashik,19.9975,73.7898,251,170.1,217.1,6.9,3,No,No,31.6,High Risk
+2023-03-22,Maharashtra,Nashik,19.9975,73.7898,213,133.5,181.1,6.6,5,No,No,42.78,High Risk
+2023-03-26,Maharashtra,Nashik,19.9975,73.7898,79,42.6,76.5,8.9,7,No,No,82.7,Low Risk
+2023-04-15,Maharashtra,Nashik,19.9975,73.7898,218,130.5,204.8,7.0,6,Yes,No,53.25,High Risk
+2023-04-28,Maharashtra,Nashik,19.9975,73.7898,251,155.9,228.1,7.4,7,Yes,No,65.07,High Risk
+2023-04-30,Maharashtra,Nashik,19.9975,73.7898,215,112.0,201.4,7.5,4,No,No,43.06,High Risk
+2023-05-23,Maharashtra,Nashik,19.9975,73.7898,208,139.2,176.7,7.1,5,Yes,No,44.91,High Risk
+2023-07-04,Maharashtra,Nashik,19.9975,73.7898,175,91.2,150.5,7.5,8,Yes,No,72.7,Moderate Risk
+2023-07-23,Maharashtra,Nashik,19.9975,73.7898,224,124.5,186.7,7.8,5,Yes,No,50.45,High Risk
+2023-08-11,Maharashtra,Nashik,19.9975,73.7898,171,112.4,151.7,7.1,6,Yes,No,53.33,Moderate Risk
+2023-08-19,Maharashtra,Nashik,19.9975,73.7898,266,152.7,243.5,6.3,5,Yes,No,43.54,High Risk
+2023-09-13,Maharashtra,Nashik,19.9975,73.7898,74,52.3,70.5,7.7,8,No,No,81.23,Low Risk
+2023-10-05,Maharashtra,Nashik,19.9975,73.7898,100,56.8,75.9,8.0,7,No,No,68.87,Low Risk
+2023-10-14,Maharashtra,Nashik,19.9975,73.7898,268,167.1,235.8,7.5,6,Yes,No,54.98,High Risk
+2023-10-15,Maharashtra,Nashik,19.9975,73.7898,169,84.5,138.6,7.5,5,No,No,53.39,Moderate Risk
+2023-10-19,Maharashtra,Nashik,19.9975,73.7898,259,144.9,199.1,7.2,5,Yes,No,46.71,High Risk
+2023-11-09,Maharashtra,Nashik,19.9975,73.7898,314,177.3,291.1,6.0,6,No,Yes,44.2,High Risk
+2024-01-09,Maharashtra,Nashik,19.9975,73.7898,194,111.4,154.0,7.4,6,Yes,No,53.93,Moderate Risk
+2024-01-19,Maharashtra,Nashik,19.9975,73.7898,153,85.0,135.5,7.2,6,No,No,57.51,Moderate Risk
+2024-03-08,Maharashtra,Nashik,19.9975,73.7898,206,127.4,183.4,7.5,7,No,No,66.15,High Risk
+2024-03-10,Maharashtra,Nashik,19.9975,73.7898,139,85.9,116.6,7.5,7,No,No,70.96,Moderate Risk
+2024-03-15,Maharashtra,Nashik,19.9975,73.7898,205,112.7,193.9,7.2,7,No,No,68.98,High Risk
+2024-04-28,Maharashtra,Nashik,19.9975,73.7898,253,158.6,218.8,7.3,5,Yes,No,46.07,High Risk
+2023-02-04,Uttar Pradesh,Noida,28.5355,77.391,172,89.2,169.9,7.4,6,Yes,No,57.88,Moderate Risk
+2023-03-01,Uttar Pradesh,Noida,28.5355,77.391,165,97.7,142.6,7.4,7,No,No,65.24,Moderate Risk
+2023-03-16,Uttar Pradesh,Noida,28.5355,77.391,273,161.0,269.6,7.1,4,Yes,Yes,37.33,High Risk
+2023-03-18,Uttar Pradesh,Noida,28.5355,77.391,138,71.6,121.5,7.9,7,No,No,75.2,Moderate Risk
+2023-03-20,Uttar Pradesh,Noida,28.5355,77.391,66,43.0,69.1,7.8,8,No,No,76.68,Low Risk
+2023-04-03,Uttar Pradesh,Noida,28.5355,77.391,200,91.6,180.3,7.4,4,Yes,No,38.81,Moderate Risk
+2023-04-14,Uttar Pradesh,Noida,28.5355,77.391,244,149.5,221.8,6.7,7,Yes,No,60.76,High Risk
+2023-05-18,Uttar Pradesh,Noida,28.5355,77.391,194,99.4,173.8,7.4,6,No,No,54.36,Moderate Risk
+2023-05-19,Uttar Pradesh,Noida,28.5355,77.391,174,121.4,140.0,7.8,7,Yes,No,74.15,Moderate Risk
+2023-05-26,Uttar Pradesh,Noida,28.5355,77.391,86,51.3,80.9,8.6,7,No,No,75.0,Low Risk
+2023-06-03,Uttar Pradesh,Noida,28.5355,77.391,78,41.4,58.5,8.1,7,No,No,72.44,Low Risk
+2023-06-06,Uttar Pradesh,Noida,28.5355,77.391,50,16.7,69.4,7.9,10,No,No,95.08,Low Risk
+2023-06-13,Uttar Pradesh,Noida,28.5355,77.391,55,38.5,76.5,7.6,7,No,No,64.57,Low Risk
+2023-07-24,Uttar Pradesh,Noida,28.5355,77.391,108,57.4,110.5,7.1,7,No,No,66.48,Moderate Risk
+2023-07-25,Uttar Pradesh,Noida,28.5355,77.391,127,97.6,95.3,7.3,8,No,No,71.04,Moderate Risk
+2023-08-02,Uttar Pradesh,Noida,28.5355,77.391,99,38.9,124.4,8.0,7,No,No,72.49,Low Risk
+2023-08-22,Uttar Pradesh,Noida,28.5355,77.391,52,21.4,55.3,8.5,8,No,No,84.95,Low Risk
+2023-11-07,Uttar Pradesh,Noida,28.5355,77.391,348,205.2,305.7,6.0,2,No,No,15.1,High Risk
+2023-11-19,Uttar Pradesh,Noida,28.5355,77.391,183,110.9,180.5,7.1,4,Yes,No,39.97,Moderate Risk
+2023-11-27,Uttar Pradesh,Noida,28.5355,77.391,178,101.1,168.2,7.8,6,No,No,56.47,Moderate Risk
+2023-12-15,Uttar Pradesh,Noida,28.5355,77.391,363,228.1,304.4,6.3,3,Yes,Yes,27.61,High Risk
+2023-12-16,Uttar Pradesh,Noida,28.5355,77.391,233,142.4,211.5,7.7,4,No,No,40.53,High Risk
+2024-01-11,Uttar Pradesh,Noida,28.5355,77.391,173,114.0,164.6,7.7,5,No,No,55.55,Moderate Risk
+2024-01-20,Uttar Pradesh,Noida,28.5355,77.391,157,80.1,129.6,7.1,8,Yes,No,73.11,Moderate Risk
+2024-01-28,Uttar Pradesh,Noida,28.5355,77.391,254,137.9,223.9,7.1,4,Yes,No,35.1,High Risk
+2024-02-02,Uttar Pradesh,Noida,28.5355,77.391,240,150.4,207.2,7.1,6,Yes,No,52.86,High Risk
+2024-02-21,Uttar Pradesh,Noida,28.5355,77.391,201,125.0,167.1,7.5,4,No,No,39.18,High Risk
+2024-03-21,Uttar Pradesh,Noida,28.5355,77.391,242,155.8,240.9,6.7,4,No,No,38.79,High Risk
+2024-04-09,Uttar Pradesh,Noida,28.5355,77.391,227,134.3,186.9,6.8,6,Yes,No,51.47,High Risk
+2024-04-20,Uttar Pradesh,Noida,28.5355,77.391,57,30.6,63.2,8.4,10,No,No,100.41,Low Risk
+2024-04-21,Uttar Pradesh,Noida,28.5355,77.391,93,64.7,111.1,7.8,8,No,No,82.38,Low Risk
+2024-05-10,Uttar Pradesh,Noida,28.5355,77.391,166,89.7,132.8,7.5,8,Yes,No,72.98,Moderate Risk
+2024-05-13,Uttar Pradesh,Noida,28.5355,77.391,196,132.9,193.2,7.1,6,Yes,No,56.36,Moderate Risk
+2023-01-03,Goa,Panaji,15.4909,73.8278,177,102.8,188.8,7.1,6,Yes,No,56.12,Moderate Risk
+2023-01-10,Goa,Panaji,15.4909,73.8278,241,136.4,233.7,6.2,5,Yes,No,37.69,High Risk
+2023-02-20,Goa,Panaji,15.4909,73.8278,167,104.7,134.2,7.5,8,No,No,75.52,Moderate Risk
+2023-03-29,Goa,Panaji,15.4909,73.8278,164,93.0,158.3,7.2,6,No,No,58.05,Moderate Risk
+2023-03-31,Goa,Panaji,15.4909,73.8278,230,144.0,191.7,6.7,3,No,No,30.26,High Risk
+2023-04-13,Goa,Panaji,15.4909,73.8278,122,78.0,94.0,8.1,6,No,No,63.86,Moderate Risk
+2023-04-21,Goa,Panaji,15.4909,73.8278,51,22.3,56.0,8.3,8,No,No,80.46,Low Risk
+2023-05-25,Goa,Panaji,15.4909,73.8278,75,47.0,83.3,8.5,9,No,No,98.5,Low Risk
+2023-06-22,Goa,Panaji,15.4909,73.8278,165,111.4,119.8,7.9,6,No,No,61.07,Moderate Risk
+2023-07-01,Goa,Panaji,15.4909,73.8278,50,34.5,38.0,7.8,9,No,No,84.88,Low Risk
+2023-07-10,Goa,Panaji,15.4909,73.8278,100,64.6,109.5,7.6,7,No,No,73.31,Low Risk
+2023-07-25,Goa,Panaji,15.4909,73.8278,69,48.5,63.9,7.8,10,No,No,93.36,Low Risk
+2023-09-05,Goa,Panaji,15.4909,73.8278,147,78.6,146.3,7.2,6,Yes,No,59.42,Moderate Risk
+2023-09-14,Goa,Panaji,15.4909,73.8278,88,74.4,96.4,7.7,6,No,No,61.76,Low Risk
+2023-10-08,Goa,Panaji,15.4909,73.8278,283,171.5,260.5,6.4,4,No,No,34.39,High Risk
+2023-11-18,Goa,Panaji,15.4909,73.8278,226,132.7,223.6,6.7,4,Yes,No,38.27,High Risk
+2023-11-23,Goa,Panaji,15.4909,73.8278,391,254.5,345.1,6.0,1,No,No,7.24,High Risk
+2023-12-19,Goa,Panaji,15.4909,73.8278,349,204.1,316.4,6.3,4,No,Yes,32.52,High Risk
+2024-01-01,Goa,Panaji,15.4909,73.8278,295,176.9,278.5,6.4,4,No,Yes,31.26,High Risk
+2024-01-07,Goa,Panaji,15.4909,73.8278,254,146.9,218.5,6.3,4,Yes,No,33.4,High Risk
+2024-01-23,Goa,Panaji,15.4909,73.8278,166,92.4,138.0,8.1,6,Yes,No,65.47,Moderate Risk
+2024-02-03,Goa,Panaji,15.4909,73.8278,100,68.5,87.9,8.0,7,No,No,76.1,Low Risk
+2024-02-04,Goa,Panaji,15.4909,73.8278,232,132.1,234.2,7.4,5,No,No,48.01,High Risk
+2024-03-04,Goa,Panaji,15.4909,73.8278,84,54.1,105.6,7.7,8,No,No,80.82,Low Risk
+2024-03-06,Goa,Panaji,15.4909,73.8278,87,50.7,48.7,8.1,10,No,No,97.17,Low Risk
+2024-03-09,Goa,Panaji,15.4909,73.8278,257,159.2,262.4,7.4,6,No,No,53.07,High Risk
+2024-03-09,Goa,Panaji,15.4909,73.8278,78,46.0,95.1,7.4,9,No,No,83.07,Low Risk
+2024-03-17,Goa,Panaji,15.4909,73.8278,69,34.5,49.4,8.2,8,No,No,85.14,Low Risk
+2024-03-29,Goa,Panaji,15.4909,73.8278,195,103.9,193.5,7.1,9,Yes,No,78.17,Moderate Risk
+2024-04-17,Goa,Panaji,15.4909,73.8278,274,165.5,257.5,7.0,4,No,Yes,39.73,High Risk
+2024-04-26,Goa,Panaji,15.4909,73.8278,152,89.6,155.6,7.8,6,Yes,No,61.62,Moderate Risk
+2023-01-04,Bihar,Patna,25.5941,85.1376,358,227.8,323.8,6.6,2,No,Yes,18.56,High Risk
+2023-01-12,Bihar,Patna,25.5941,85.1376,188,119.3,140.8,7.2,5,Yes,No,46.37,Moderate Risk
+2023-01-20,Bihar,Patna,25.5941,85.1376,210,128.1,181.7,7.8,5,No,No,54.64,High Risk
+2023-04-07,Bihar,Patna,25.5941,85.1376,59,34.5,55.4,8.4,9,No,No,93.66,Low Risk
+2023-04-15,Bihar,Patna,25.5941,85.1376,149,88.0,127.7,7.4,8,Yes,No,72.09,Moderate Risk
+2023-04-24,Bihar,Patna,25.5941,85.1376,69,42.5,66.6,7.9,8,No,No,81.86,Low Risk
+2023-05-27,Bihar,Patna,25.5941,85.1376,116,80.5,98.8,7.8,6,No,No,60.78,Moderate Risk
+2023-06-03,Bihar,Patna,25.5941,85.1376,67,49.8,44.8,7.7,9,No,No,90.86,Low Risk
+2023-06-16,Bihar,Patna,25.5941,85.1376,218,119.2,189.9,6.8,3,Yes,No,29.94,High Risk
+2023-07-10,Bihar,Patna,25.5941,85.1376,195,119.2,188.7,6.9,4,Yes,No,37.28,Moderate Risk
+2023-07-11,Bihar,Patna,25.5941,85.1376,152,85.6,137.1,7.9,7,No,No,66.91,Moderate Risk
+2023-07-16,Bihar,Patna,25.5941,85.1376,122,75.1,113.8,8.1,9,No,No,88.12,Moderate Risk
+2023-09-28,Bihar,Patna,25.5941,85.1376,156,98.3,160.9,7.2,6,No,No,58.03,Moderate Risk
+2023-09-30,Bihar,Patna,25.5941,85.1376,117,84.1,98.6,7.5,8,No,No,75.25,Moderate Risk
+2023-10-01,Bihar,Patna,25.5941,85.1376,69,39.7,26.0,7.5,8,No,No,73.65,Low Risk
+2023-10-22,Bihar,Patna,25.5941,85.1376,177,106.3,165.3,7.5,6,No,No,54.39,Moderate Risk
+2023-11-06,Bihar,Patna,25.5941,85.1376,239,153.1,213.4,7.5,5,No,No,49.23,High Risk
+2023-12-01,Bihar,Patna,25.5941,85.1376,242,141.3,190.1,6.9,5,Yes,No,44.42,High Risk
+2023-12-16,Bihar,Patna,25.5941,85.1376,205,119.2,175.8,7.8,4,Yes,No,44.38,High Risk
+2024-01-05,Bihar,Patna,25.5941,85.1376,261,172.4,216.7,7.7,2,No,Yes,27.08,High Risk
+2024-01-07,Bihar,Patna,25.5941,85.1376,160,103.6,151.7,8.0,8,Yes,No,78.28,Moderate Risk
+2024-01-14,Bihar,Patna,25.5941,85.1376,222,135.8,176.9,7.6,6,Yes,No,60.16,High Risk
+2024-01-27,Bihar,Patna,25.5941,85.1376,190,121.5,146.6,7.3,5,Yes,No,51.89,Moderate Risk
+2024-02-01,Bihar,Patna,25.5941,85.1376,95,73.8,59.5,8.0,9,No,No,87.31,Low Risk
+2024-02-26,Bihar,Patna,25.5941,85.1376,91,57.4,85.0,8.4,7,No,No,71.06,Low Risk
+2024-03-30,Bihar,Patna,25.5941,85.1376,153,85.1,141.8,7.8,7,No,No,70.85,Moderate Risk
+2024-04-08,Bihar,Patna,25.5941,85.1376,231,148.2,242.8,7.0,5,Yes,No,49.78,High Risk
+2023-01-01,Maharashtra,Pune,18.5204,73.8567,206,120.1,180.2,7.1,7,No,No,67.64,High Risk
+2023-01-07,Maharashtra,Pune,18.5204,73.8567,178,122.5,159.2,7.2,8,Yes,No,71.55,Moderate Risk
+2023-01-16,Maharashtra,Pune,18.5204,73.8567,357,224.1,301.0,6.5,3,No,Yes,27.74,High Risk
+2023-01-29,Maharashtra,Pune,18.5204,73.8567,280,161.4,239.8,6.7,3,Yes,Yes,28.71,High Risk
+2023-03-28,Maharashtra,Pune,18.5204,73.8567,61,26.3,47.0,8.4,9,No,No,99.48,Low Risk
+2023-04-06,Maharashtra,Pune,18.5204,73.8567,138,91.1,134.0,7.9,6,No,No,65.17,Moderate Risk
+2023-05-01,Maharashtra,Pune,18.5204,73.8567,91,53.0,81.5,8.1,8,No,No,86.09,Low Risk
+2023-05-11,Maharashtra,Pune,18.5204,73.8567,67,54.0,72.0,8.2,7,No,No,78.87,Low Risk
+2023-05-21,Maharashtra,Pune,18.5204,73.8567,92,49.3,92.6,8.2,7,No,No,74.71,Low Risk
+2023-06-07,Maharashtra,Pune,18.5204,73.8567,69,45.0,45.0,8.4,7,No,No,78.03,Low Risk
+2023-06-13,Maharashtra,Pune,18.5204,73.8567,134,76.9,87.3,8.2,6,No,No,61.42,Moderate Risk
+2023-06-26,Maharashtra,Pune,18.5204,73.8567,108,68.8,104.2,8.0,6,No,No,66.15,Moderate Risk
+2023-07-01,Maharashtra,Pune,18.5204,73.8567,165,98.8,144.6,7.5,7,No,No,65.03,Moderate Risk
+2023-07-06,Maharashtra,Pune,18.5204,73.8567,299,172.9,281.1,6.7,4,No,Yes,32.92,High Risk
+2023-08-25,Maharashtra,Pune,18.5204,73.8567,187,102.2,180.1,6.9,4,No,No,34.45,Moderate Risk
+2023-09-14,Maharashtra,Pune,18.5204,73.8567,70,52.9,46.1,7.9,9,No,No,88.61,Low Risk
+2023-11-14,Maharashtra,Pune,18.5204,73.8567,229,141.2,215.3,7.3,6,No,No,56.89,High Risk
+2023-11-20,Maharashtra,Pune,18.5204,73.8567,388,234.6,343.0,6.4,2,Yes,Yes,18.42,High Risk
+2023-11-25,Maharashtra,Pune,18.5204,73.8567,151,70.0,141.2,7.0,7,No,No,59.32,Moderate Risk
+2023-12-11,Maharashtra,Pune,18.5204,73.8567,358,221.3,333.4,5.9,3,Yes,No,23.61,High Risk
+2023-12-23,Maharashtra,Pune,18.5204,73.8567,350,214.3,296.4,6.4,5,No,Yes,38.61,High Risk
+2024-01-21,Maharashtra,Pune,18.5204,73.8567,352,213.5,341.9,6.5,3,Yes,Yes,29.07,High Risk
+2024-03-20,Maharashtra,Pune,18.5204,73.8567,282,165.1,268.6,6.8,4,No,Yes,37.64,High Risk
+2024-05-09,Maharashtra,Pune,18.5204,73.8567,163,112.5,165.8,7.3,7,No,No,66.96,Moderate Risk
+2023-01-13,Chhattisgarh,Raipur,21.2514,81.6296,269,161.4,247.7,7.0,5,No,Yes,43.76,High Risk
+2023-01-23,Chhattisgarh,Raipur,21.2514,81.6296,319,187.7,274.6,6.2,4,No,No,30.77,High Risk
+2023-02-11,Chhattisgarh,Raipur,21.2514,81.6296,282,168.4,257.4,7.1,4,Yes,Yes,41.74,High Risk
+2023-02-21,Chhattisgarh,Raipur,21.2514,81.6296,138,78.7,152.5,7.9,5,No,No,55.69,Moderate Risk
+2023-02-28,Chhattisgarh,Raipur,21.2514,81.6296,285,171.7,274.8,6.6,5,No,No,46.02,High Risk
+2023-03-26,Chhattisgarh,Raipur,21.2514,81.6296,209,134.5,182.0,6.7,5,Yes,No,44.25,High Risk
+2023-04-16,Chhattisgarh,Raipur,21.2514,81.6296,266,154.3,239.2,6.9,3,Yes,Yes,29.29,High Risk
+2023-04-17,Chhattisgarh,Raipur,21.2514,81.6296,137,84.4,142.5,7.3,6,No,No,57.37,Moderate Risk
+2023-05-05,Chhattisgarh,Raipur,21.2514,81.6296,90,50.5,82.6,8.5,8,No,No,88.95,Low Risk
+2023-05-20,Chhattisgarh,Raipur,21.2514,81.6296,155,82.9,130.7,7.0,4,No,No,40.14,Moderate Risk
+2023-06-05,Chhattisgarh,Raipur,21.2514,81.6296,109,69.8,86.2,8.0,7,No,No,68.87,Moderate Risk
+2023-06-29,Chhattisgarh,Raipur,21.2514,81.6296,83,51.3,79.2,7.7,9,No,No,83.25,Low Risk
+2023-07-05,Chhattisgarh,Raipur,21.2514,81.6296,136,76.2,136.4,7.7,4,No,No,43.59,Moderate Risk
+2023-07-11,Chhattisgarh,Raipur,21.2514,81.6296,202,119.4,180.2,7.6,7,Yes,No,70.22,High Risk
+2023-08-07,Chhattisgarh,Raipur,21.2514,81.6296,61,22.5,60.4,7.2,9,No,No,78.71,Low Risk
+2023-08-10,Chhattisgarh,Raipur,21.2514,81.6296,52,29.2,28.3,8.4,9,No,No,93.54,Low Risk
+2023-09-11,Chhattisgarh,Raipur,21.2514,81.6296,262,153.6,243.9,7.0,5,No,No,43.02,High Risk
+2023-09-17,Chhattisgarh,Raipur,21.2514,81.6296,214,133.5,214.9,8.1,5,No,No,51.48,High Risk
+2023-09-30,Chhattisgarh,Raipur,21.2514,81.6296,274,171.9,229.8,7.1,4,Yes,Yes,39.4,High Risk
+2023-10-30,Chhattisgarh,Raipur,21.2514,81.6296,277,188.8,235.3,8.0,4,No,Yes,44.78,High Risk
+2023-11-19,Chhattisgarh,Raipur,21.2514,81.6296,260,153.1,230.0,7.0,4,Yes,No,38.71,High Risk
+2024-01-10,Chhattisgarh,Raipur,21.2514,81.6296,160,109.5,148.2,7.6,5,No,No,52.28,Moderate Risk
+2024-01-13,Chhattisgarh,Raipur,21.2514,81.6296,160,99.3,162.1,8.0,6,No,No,59.59,Moderate Risk
+2024-01-23,Chhattisgarh,Raipur,21.2514,81.6296,395,259.4,341.4,5.7,3,No,Yes,24.63,High Risk
+2024-02-16,Chhattisgarh,Raipur,21.2514,81.6296,152,98.8,148.9,7.0,7,Yes,No,62.03,Moderate Risk
+2024-02-25,Chhattisgarh,Raipur,21.2514,81.6296,286,176.4,286.8,6.9,2,No,Yes,23.09,High Risk
+2024-03-02,Chhattisgarh,Raipur,21.2514,81.6296,150,92.8,131.6,7.3,6,No,No,52.81,Moderate Risk
+2024-04-16,Chhattisgarh,Raipur,21.2514,81.6296,108,64.5,77.3,8.1,7,No,No,74.25,Moderate Risk
+2024-05-13,Chhattisgarh,Raipur,21.2514,81.6296,54,30.3,71.0,8.2,8,No,No,84.68,Low Risk
+2023-01-22,Jharkhand,Ranchi,23.3441,85.3096,152,89.5,116.3,7.4,7,No,No,69.59,Moderate Risk
+2023-02-22,Jharkhand,Ranchi,23.3441,85.3096,141,90.5,136.2,6.9,7,Yes,No,59.82,Moderate Risk
+2023-02-26,Jharkhand,Ranchi,23.3441,85.3096,271,172.1,251.6,7.1,5,No,Yes,43.4,High Risk
+2023-02-26,Jharkhand,Ranchi,23.3441,85.3096,281,155.2,251.6,7.0,4,No,No,40.74,High Risk
+2023-03-28,Jharkhand,Ranchi,23.3441,85.3096,91,57.8,77.5,7.3,8,No,No,70.93,Low Risk
+2023-04-15,Jharkhand,Ranchi,23.3441,85.3096,288,179.4,269.6,6.9,2,Yes,Yes,24.56,High Risk
+2023-06-16,Jharkhand,Ranchi,23.3441,85.3096,69,41.4,74.4,8.5,7,No,No,79.56,Low Risk
+2023-06-23,Jharkhand,Ranchi,23.3441,85.3096,214,128.7,198.0,6.5,5,No,No,44.63,High Risk
+2023-07-07,Jharkhand,Ranchi,23.3441,85.3096,157,99.5,148.6,6.8,6,No,No,50.25,Moderate Risk
+2023-09-15,Jharkhand,Ranchi,23.3441,85.3096,250,144.3,254.9,7.2,6,No,No,54.22,High Risk
+2023-09-21,Jharkhand,Ranchi,23.3441,85.3096,147,102.6,124.6,7.6,6,No,No,61.59,Moderate Risk
+2023-09-25,Jharkhand,Ranchi,23.3441,85.3096,84,58.9,65.3,8.7,9,No,No,96.04,Low Risk
+2023-09-30,Jharkhand,Ranchi,23.3441,85.3096,162,110.3,146.1,7.8,6,Yes,No,60.06,Moderate Risk
+2023-10-02,Jharkhand,Ranchi,23.3441,85.3096,235,132.9,225.9,7.2,5,Yes,No,44.11,High Risk
+2023-10-23,Jharkhand,Ranchi,23.3441,85.3096,51,30.3,42.8,8.1,7,No,No,69.25,Low Risk
+2023-11-24,Jharkhand,Ranchi,23.3441,85.3096,252,148.3,227.4,6.7,6,Yes,No,49.62,High Risk
+2024-01-07,Jharkhand,Ranchi,23.3441,85.3096,316,203.2,243.7,7.1,4,Yes,Yes,42.19,High Risk
+2024-01-11,Jharkhand,Ranchi,23.3441,85.3096,237,147.7,213.4,6.8,5,Yes,No,42.3,High Risk
+2024-02-13,Jharkhand,Ranchi,23.3441,85.3096,152,108.6,139.3,7.5,6,Yes,No,61.81,Moderate Risk
+2024-03-12,Jharkhand,Ranchi,23.3441,85.3096,62,20.7,73.8,7.8,9,No,No,84.81,Low Risk
+2024-03-29,Jharkhand,Ranchi,23.3441,85.3096,159,95.6,164.3,7.5,7,No,No,65.23,Moderate Risk
+2024-04-09,Jharkhand,Ranchi,23.3441,85.3096,209,118.6,202.6,7.6,7,No,No,65.53,High Risk
+2024-05-06,Jharkhand,Ranchi,23.3441,85.3096,207,116.5,185.8,6.3,7,No,No,54.51,High Risk
+2023-01-02,Meghalaya,Shillong,25.5788,91.8933,393,235.7,350.5,5.6,2,Yes,No,19.29,High Risk
+2023-01-08,Meghalaya,Shillong,25.5788,91.8933,193,122.0,193.0,7.3,6,No,No,52.75,Moderate Risk
+2023-01-27,Meghalaya,Shillong,25.5788,91.8933,204,120.7,181.1,6.9,4,Yes,No,37.89,High Risk
+2023-02-15,Meghalaya,Shillong,25.5788,91.8933,102,57.5,89.5,8.2,8,No,No,87.93,Moderate Risk
+2023-02-18,Meghalaya,Shillong,25.5788,91.8933,101,68.7,81.6,8.2,7,No,No,72.72,Moderate Risk
+2023-03-27,Meghalaya,Shillong,25.5788,91.8933,182,108.9,161.2,7.2,6,Yes,No,54.86,Moderate Risk
+2023-04-12,Meghalaya,Shillong,25.5788,91.8933,73,48.8,77.9,7.7,9,No,No,89.96,Low Risk
+2023-04-18,Meghalaya,Shillong,25.5788,91.8933,221,129.5,189.0,7.4,6,No,No,58.4,High Risk
+2023-04-26,Meghalaya,Shillong,25.5788,91.8933,240,130.3,212.6,6.5,3,No,No,26.63,High Risk
+2023-05-14,Meghalaya,Shillong,25.5788,91.8933,114,71.3,95.0,7.6,6,No,No,59.33,Moderate Risk
+2023-06-04,Meghalaya,Shillong,25.5788,91.8933,170,110.8,149.7,7.4,7,No,No,64.37,Moderate Risk
+2023-07-17,Meghalaya,Shillong,25.5788,91.8933,94,52.8,90.8,7.8,8,No,No,83.86,Low Risk
+2023-07-21,Meghalaya,Shillong,25.5788,91.8933,251,137.1,216.3,6.7,4,Yes,No,33.62,High Risk
+2023-08-13,Meghalaya,Shillong,25.5788,91.8933,100,50.9,77.7,7.7,7,No,No,68.49,Low Risk
+2023-08-28,Meghalaya,Shillong,25.5788,91.8933,171,104.9,167.4,7.2,6,Yes,No,57.45,Moderate Risk
+2023-09-03,Meghalaya,Shillong,25.5788,91.8933,257,150.6,227.2,6.6,5,No,No,41.4,High Risk
+2023-09-27,Meghalaya,Shillong,25.5788,91.8933,109,62.2,93.3,8.0,8,No,No,85.39,Moderate Risk
+2023-10-06,Meghalaya,Shillong,25.5788,91.8933,76,37.7,74.9,7.8,8,No,No,81.1,Low Risk
+2023-10-09,Meghalaya,Shillong,25.5788,91.8933,135,83.0,125.8,7.5,7,No,No,62.86,Moderate Risk
+2023-10-12,Meghalaya,Shillong,25.5788,91.8933,244,165.8,217.3,6.4,5,Yes,No,41.35,High Risk
+2023-11-24,Meghalaya,Shillong,25.5788,91.8933,156,97.9,137.7,7.0,7,Yes,No,63.4,Moderate Risk
+2023-11-25,Meghalaya,Shillong,25.5788,91.8933,166,98.9,134.0,8.0,7,Yes,No,68.4,Moderate Risk
+2023-11-29,Meghalaya,Shillong,25.5788,91.8933,296,168.1,257.3,6.5,3,No,Yes,26.17,High Risk
+2023-12-07,Meghalaya,Shillong,25.5788,91.8933,291,165.0,272.2,7.1,2,Yes,Yes,20.64,High Risk
+2023-12-19,Meghalaya,Shillong,25.5788,91.8933,313,182.0,266.5,6.3,2,Yes,Yes,18.97,High Risk
+2024-01-03,Meghalaya,Shillong,25.5788,91.8933,322,206.6,272.9,6.8,2,Yes,No,21.42,High Risk
+2024-01-03,Meghalaya,Shillong,25.5788,91.8933,356,201.6,314.5,6.4,2,Yes,Yes,19.57,High Risk
+2024-01-25,Meghalaya,Shillong,25.5788,91.8933,360,216.9,349.9,6.1,3,No,No,28.04,High Risk
+2024-02-05,Meghalaya,Shillong,25.5788,91.8933,235,141.8,203.2,6.7,5,Yes,No,45.87,High Risk
+2024-02-14,Meghalaya,Shillong,25.5788,91.8933,148,86.3,117.2,6.7,8,No,No,65.39,Moderate Risk
+2024-04-07,Meghalaya,Shillong,25.5788,91.8933,93,31.6,75.7,8.6,8,No,No,87.04,Low Risk
+2024-04-21,Meghalaya,Shillong,25.5788,91.8933,71,44.4,70.0,8.0,8,No,No,78.3,Low Risk
+2024-04-22,Meghalaya,Shillong,25.5788,91.8933,292,179.2,235.7,6.8,3,No,Yes,27.8,High Risk
+2024-04-24,Meghalaya,Shillong,25.5788,91.8933,120,72.0,135.1,7.7,7,No,No,66.79,Moderate Risk
+2024-05-03,Meghalaya,Shillong,25.5788,91.8933,98,46.1,90.0,8.2,7,No,No,73.83,Low Risk
+2024-05-07,Meghalaya,Shillong,25.5788,91.8933,103,59.3,85.7,7.2,7,No,No,62.81,Moderate Risk
+2023-01-08,Gujarat,Surat,21.1702,72.8311,339,197.6,320.7,5.8,1,No,Yes,6.93,High Risk
+2023-01-15,Gujarat,Surat,21.1702,72.8311,325,193.0,280.9,6.8,4,No,Yes,39.22,High Risk
+2023-01-25,Gujarat,Surat,21.1702,72.8311,203,124.6,209.1,7.4,6,No,No,56.05,High Risk
+2023-02-28,Gujarat,Surat,21.1702,72.8311,296,195.6,272.1,6.8,3,No,No,28.82,High Risk
+2023-03-13,Gujarat,Surat,21.1702,72.8311,178,112.2,165.3,7.0,5,No,No,49.2,Moderate Risk
+2023-04-07,Gujarat,Surat,21.1702,72.8311,250,140.1,216.5,7.0,4,No,No,37.65,High Risk
+2023-04-07,Gujarat,Surat,21.1702,72.8311,162,94.9,133.0,7.6,9,Yes,No,88.38,Moderate Risk
+2023-04-16,Gujarat,Surat,21.1702,72.8311,239,155.9,210.6,7.0,5,Yes,No,47.06,High Risk
+2023-05-08,Gujarat,Surat,21.1702,72.8311,222,151.1,202.0,7.2,4,No,No,36.91,High Risk
+2023-05-22,Gujarat,Surat,21.1702,72.8311,164,86.9,125.1,7.5,5,Yes,No,53.07,Moderate Risk
+2023-05-26,Gujarat,Surat,21.1702,72.8311,149,71.6,148.0,7.3,7,No,No,68.2,Moderate Risk
+2023-05-26,Gujarat,Surat,21.1702,72.8311,184,97.6,176.8,7.4,7,Yes,No,66.99,Moderate Risk
+2023-09-19,Gujarat,Surat,21.1702,72.8311,234,133.6,225.7,7.1,4,Yes,No,40.9,High Risk
+2023-09-26,Gujarat,Surat,21.1702,72.8311,163,77.5,149.5,7.2,7,Yes,No,65.75,Moderate Risk
+2023-10-02,Gujarat,Surat,21.1702,72.8311,130,81.1,127.0,8.0,9,No,No,87.56,Moderate Risk
+2023-10-07,Gujarat,Surat,21.1702,72.8311,129,75.4,117.0,8.0,7,No,No,72.01,Moderate Risk
+2023-11-04,Gujarat,Surat,21.1702,72.8311,178,118.2,147.6,7.4,6,No,No,60.86,Moderate Risk
+2023-11-08,Gujarat,Surat,21.1702,72.8311,387,202.1,356.9,6.2,1,Yes,Yes,8.67,High Risk
+2023-12-02,Gujarat,Surat,21.1702,72.8311,388,221.7,339.7,5.7,1,No,Yes,11.57,High Risk
+2023-12-19,Gujarat,Surat,21.1702,72.8311,289,177.1,275.0,6.4,4,No,No,37.45,High Risk
+2024-01-08,Gujarat,Surat,21.1702,72.8311,218,120.7,178.0,7.6,6,No,No,58.66,High Risk
+2024-02-09,Gujarat,Surat,21.1702,72.8311,222,145.0,205.8,6.7,4,No,No,38.45,High Risk
+2024-02-10,Gujarat,Surat,21.1702,72.8311,145,76.0,133.8,8.1,6,Yes,No,63.87,Moderate Risk
+2024-02-28,Gujarat,Surat,21.1702,72.8311,68,54.7,21.3,7.2,7,No,No,64.32,Low Risk
+2024-03-25,Gujarat,Surat,21.1702,72.8311,211,120.2,197.2,7.9,5,Yes,No,53.0,High Risk
+2024-03-28,Gujarat,Surat,21.1702,72.8311,65,36.3,77.0,7.8,8,No,No,82.89,Low Risk
+2024-04-13,Gujarat,Surat,21.1702,72.8311,203,124.0,174.7,7.5,5,No,No,45.71,High Risk
+2024-04-14,Gujarat,Surat,21.1702,72.8311,253,134.8,219.3,6.8,6,No,No,53.87,High Risk
+2024-04-27,Gujarat,Surat,21.1702,72.8311,79,49.4,95.6,7.7,10,No,No,92.56,Low Risk
+2024-05-06,Gujarat,Surat,21.1702,72.8311,172,118.9,155.8,7.2,5,Yes,No,48.77,Moderate Risk
+2024-05-12,Gujarat,Surat,21.1702,72.8311,165,110.0,144.7,7.4,6,No,No,55.69,Moderate Risk
+2023-01-04,Kerala,Thiruvananthapuram,8.5241,76.9366,239,164.7,221.6,7.3,7,No,No,63.45,High Risk
+2023-01-10,Kerala,Thiruvananthapuram,8.5241,76.9366,308,166.3,280.2,6.7,3,Yes,Yes,29.63,High Risk
+2023-01-14,Kerala,Thiruvananthapuram,8.5241,76.9366,336,210.1,287.6,6.4,4,No,Yes,32.69,High Risk
+2023-01-25,Kerala,Thiruvananthapuram,8.5241,76.9366,224,130.0,221.4,6.3,4,No,No,32.7,High Risk
+2023-02-04,Kerala,Thiruvananthapuram,8.5241,76.9366,128,91.1,136.0,8.3,4,No,No,49.51,Moderate Risk
+2023-02-09,Kerala,Thiruvananthapuram,8.5241,76.9366,182,123.3,157.7,7.2,2,Yes,No,25.02,Moderate Risk
+2023-02-10,Kerala,Thiruvananthapuram,8.5241,76.9366,171,109.3,131.4,6.8,8,Yes,No,67.73,Moderate Risk
+2023-02-16,Kerala,Thiruvananthapuram,8.5241,76.9366,81,52.9,76.0,8.1,7,No,No,69.06,Low Risk
+2023-02-18,Kerala,Thiruvananthapuram,8.5241,76.9366,239,134.6,242.1,6.7,6,No,No,55.39,High Risk
+2023-02-22,Kerala,Thiruvananthapuram,8.5241,76.9366,179,101.4,188.9,7.4,5,Yes,No,47.46,Moderate Risk
+2023-02-25,Kerala,Thiruvananthapuram,8.5241,76.9366,71,44.6,67.5,7.8,7,No,No,74.21,Low Risk
+2023-03-03,Kerala,Thiruvananthapuram,8.5241,76.9366,181,116.8,137.3,7.2,8,No,No,71.29,Moderate Risk
+2023-03-18,Kerala,Thiruvananthapuram,8.5241,76.9366,204,111.6,176.4,7.6,7,No,No,67.81,High Risk
+2023-03-29,Kerala,Thiruvananthapuram,8.5241,76.9366,253,154.0,212.5,6.7,6,No,No,51.33,High Risk
+2023-05-13,Kerala,Thiruvananthapuram,8.5241,76.9366,71,36.1,64.8,7.9,8,No,No,83.0,Low Risk
+2023-05-24,Kerala,Thiruvananthapuram,8.5241,76.9366,88,23.8,84.7,7.8,7,No,No,70.44,Low Risk
+2023-07-15,Kerala,Thiruvananthapuram,8.5241,76.9366,83,61.5,61.8,7.1,7,No,No,66.89,Low Risk
+2023-08-11,Kerala,Thiruvananthapuram,8.5241,76.9366,169,95.4,151.0,7.4,5,No,No,49.25,Moderate Risk
+2023-08-17,Kerala,Thiruvananthapuram,8.5241,76.9366,267,152.5,265.2,6.7,4,Yes,Yes,34.9,High Risk
+2023-08-18,Kerala,Thiruvananthapuram,8.5241,76.9366,285,169.3,249.5,6.4,4,Yes,Yes,35.51,High Risk
+2023-09-12,Kerala,Thiruvananthapuram,8.5241,76.9366,191,148.3,158.1,7.1,6,Yes,No,52.48,Moderate Risk
+2023-09-24,Kerala,Thiruvananthapuram,8.5241,76.9366,148,93.3,117.5,7.6,8,No,No,78.73,Moderate Risk
+2023-11-09,Kerala,Thiruvananthapuram,8.5241,76.9366,275,161.1,261.1,7.1,4,No,No,36.41,High Risk
+2023-11-16,Kerala,Thiruvananthapuram,8.5241,76.9366,375,224.9,312.9,6.4,2,Yes,Yes,17.58,High Risk
+2023-12-08,Kerala,Thiruvananthapuram,8.5241,76.9366,241,143.0,216.5,6.8,5,No,No,41.4,High Risk
+2023-12-21,Kerala,Thiruvananthapuram,8.5241,76.9366,199,124.6,236.9,7.5,7,No,No,64.27,Moderate Risk
+2023-12-31,Kerala,Thiruvananthapuram,8.5241,76.9366,297,178.3,253.0,6.5,4,No,Yes,36.91,High Risk
+2024-01-18,Kerala,Thiruvananthapuram,8.5241,76.9366,217,131.4,219.7,7.3,5,No,No,47.2,High Risk
+2024-02-18,Kerala,Thiruvananthapuram,8.5241,76.9366,258,164.1,236.1,7.0,5,Yes,No,47.51,High Risk
+2024-03-21,Kerala,Thiruvananthapuram,8.5241,76.9366,298,176.6,245.9,6.3,5,No,Yes,40.55,High Risk
+2024-03-31,Kerala,Thiruvananthapuram,8.5241,76.9366,100,62.4,61.2,8.3,8,No,No,86.57,Low Risk
+2024-04-10,Kerala,Thiruvananthapuram,8.5241,76.9366,78,42.8,74.2,8.6,8,No,No,86.94,Low Risk
+2024-04-12,Kerala,Thiruvananthapuram,8.5241,76.9366,218,131.8,174.5,7.2,4,No,No,42.71,High Risk
+2024-04-18,Kerala,Thiruvananthapuram,8.5241,76.9366,225,129.5,219.0,7.9,5,Yes,No,47.65,High Risk
+2023-01-12,Gujarat,Vadodara,22.3072,73.1812,299,177.1,296.8,6.4,5,No,Yes,45.52,High Risk
+2023-01-19,Gujarat,Vadodara,22.3072,73.1812,368,222.9,343.2,7.2,3,No,No,33.76,High Risk
+2023-01-30,Gujarat,Vadodara,22.3072,73.1812,222,132.3,200.3,7.4,6,Yes,No,54.05,High Risk
+2023-02-28,Gujarat,Vadodara,22.3072,73.1812,139,79.6,120.3,8.1,7,No,No,76.01,Moderate Risk
+2023-03-05,Gujarat,Vadodara,22.3072,73.1812,91,47.9,79.2,7.7,7,No,No,68.78,Low Risk
+2023-03-20,Gujarat,Vadodara,22.3072,73.1812,195,114.9,198.1,7.3,6,No,No,55.86,Moderate Risk
+2023-03-25,Gujarat,Vadodara,22.3072,73.1812,154,89.7,122.0,8.6,6,Yes,No,71.75,Moderate Risk
+2023-05-07,Gujarat,Vadodara,22.3072,73.1812,172,108.1,163.0,7.7,6,No,No,55.14,Moderate Risk
+2023-06-23,Gujarat,Vadodara,22.3072,73.1812,201,113.1,169.1,7.1,5,Yes,No,49.37,High Risk
+2023-06-28,Gujarat,Vadodara,22.3072,73.1812,131,99.7,100.4,8.2,7,No,No,76.32,Moderate Risk
+2023-07-02,Gujarat,Vadodara,22.3072,73.1812,72,41.8,81.1,8.1,9,No,No,96.18,Low Risk
+2023-07-06,Gujarat,Vadodara,22.3072,73.1812,162,96.6,151.0,7.5,6,No,No,58.32,Moderate Risk
+2023-07-15,Gujarat,Vadodara,22.3072,73.1812,120,83.6,122.6,7.4,7,No,No,69.65,Moderate Risk
+2023-08-03,Gujarat,Vadodara,22.3072,73.1812,167,94.0,134.9,7.2,6,Yes,No,58.63,Moderate Risk
+2023-08-20,Gujarat,Vadodara,22.3072,73.1812,153,81.1,138.9,7.4,9,No,No,83.63,Moderate Risk
+2023-09-12,Gujarat,Vadodara,22.3072,73.1812,87,66.2,57.3,8.2,10,No,No,98.29,Low Risk
+2023-10-06,Gujarat,Vadodara,22.3072,73.1812,106,49.8,75.2,8.8,8,No,No,92.6,Moderate Risk
+2023-11-23,Gujarat,Vadodara,22.3072,73.1812,256,153.0,238.3,7.0,6,No,No,54.66,High Risk
+2024-01-17,Gujarat,Vadodara,22.3072,73.1812,385,234.7,322.8,5.9,1,No,Yes,12.92,High Risk
+2024-04-29,Gujarat,Vadodara,22.3072,73.1812,189,119.9,182.3,6.9,6,No,No,55.15,Moderate Risk
+2024-05-07,Gujarat,Vadodara,22.3072,73.1812,179,106.7,168.4,7.9,7,Yes,No,68.87,Moderate Risk
+2023-01-10,Uttar Pradesh,Varanasi,25.3176,82.9739,251,164.0,211.4,6.5,5,No,No,39.35,High Risk
+2023-02-08,Uttar Pradesh,Varanasi,25.3176,82.9739,190,108.2,157.6,7.1,6,No,No,57.21,Moderate Risk
+2023-02-12,Uttar Pradesh,Varanasi,25.3176,82.9739,93,47.0,73.2,7.8,8,No,No,74.68,Low Risk
+2023-03-10,Uttar Pradesh,Varanasi,25.3176,82.9739,58,24.2,14.7,8.2,9,No,No,93.18,Low Risk
+2023-03-21,Uttar Pradesh,Varanasi,25.3176,82.9739,184,123.3,166.1,7.0,4,Yes,No,37.27,Moderate Risk
+2023-03-24,Uttar Pradesh,Varanasi,25.3176,82.9739,174,97.2,141.2,6.5,7,Yes,No,60.82,Moderate Risk
+2023-04-05,Uttar Pradesh,Varanasi,25.3176,82.9739,55,33.6,50.8,8.4,8,No,No,89.81,Low Risk
+2023-04-17,Uttar Pradesh,Varanasi,25.3176,82.9739,275,160.8,245.9,7.0,5,Yes,Yes,47.74,High Risk
+2023-04-28,Uttar Pradesh,Varanasi,25.3176,82.9739,257,167.6,204.1,7.8,4,No,No,39.13,High Risk
+2023-05-20,Uttar Pradesh,Varanasi,25.3176,82.9739,87,35.3,81.2,7.8,7,No,No,70.8,Low Risk
+2023-07-02,Uttar Pradesh,Varanasi,25.3176,82.9739,58,31.6,34.8,8.2,9,No,No,91.11,Low Risk
+2023-07-07,Uttar Pradesh,Varanasi,25.3176,82.9739,179,114.9,170.9,7.8,6,Yes,No,59.74,Moderate Risk
+2023-07-31,Uttar Pradesh,Varanasi,25.3176,82.9739,55,30.7,48.2,8.8,8,No,No,86.27,Low Risk
+2023-08-02,Uttar Pradesh,Varanasi,25.3176,82.9739,298,183.6,266.0,6.3,4,No,No,32.87,High Risk
+2023-09-30,Uttar Pradesh,Varanasi,25.3176,82.9739,296,170.6,254.5,6.6,5,No,No,42.28,High Risk
+2023-10-24,Uttar Pradesh,Varanasi,25.3176,82.9739,204,114.9,189.3,7.7,4,No,No,38.47,High Risk
+2023-12-04,Uttar Pradesh,Varanasi,25.3176,82.9739,187,110.9,132.2,7.7,5,Yes,No,51.43,Moderate Risk
+2023-12-07,Uttar Pradesh,Varanasi,25.3176,82.9739,154,87.9,168.8,8.2,5,No,No,58.24,Moderate Risk
+2023-12-09,Uttar Pradesh,Varanasi,25.3176,82.9739,329,204.5,337.3,6.5,1,No,No,12.44,High Risk
+2023-12-11,Uttar Pradesh,Varanasi,25.3176,82.9739,295,171.3,272.0,6.2,3,Yes,No,28.64,High Risk
+2023-12-26,Uttar Pradesh,Varanasi,25.3176,82.9739,187,108.1,146.5,7.7,4,No,No,43.72,Moderate Risk
+2024-01-05,Uttar Pradesh,Varanasi,25.3176,82.9739,295,190.7,272.9,6.3,5,No,No,40.06,High Risk
+2024-02-10,Uttar Pradesh,Varanasi,25.3176,82.9739,132,86.7,127.8,7.1,6,No,No,59.73,Moderate Risk
+2024-03-17,Uttar Pradesh,Varanasi,25.3176,82.9739,285,171.6,257.4,6.1,3,Yes,No,28.87,High Risk
+2024-04-15,Uttar Pradesh,Varanasi,25.3176,82.9739,107,68.8,78.4,8.2,7,No,No,72.53,Moderate Risk
+2023-01-17,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,282,144.9,256.6,6.8,4,No,No,35.59,High Risk
+2023-01-17,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,201,116.4,160.4,6.9,6,Yes,No,54.97,High Risk
+2023-01-19,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,295,168.1,286.2,6.5,3,No,Yes,27.73,High Risk
+2023-01-25,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,348,219.2,302.7,6.0,2,Yes,Yes,16.59,High Risk
+2023-02-13,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,254,167.2,221.2,7.2,6,Yes,No,54.73,High Risk
+2023-03-10,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,133,81.4,105.9,6.7,9,No,No,73.56,Moderate Risk
+2023-03-27,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,68,67.1,69.2,8.1,9,No,No,89.12,Low Risk
+2023-04-09,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,199,128.4,196.1,7.0,5,Yes,No,44.23,Moderate Risk
+2023-04-28,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,283,172.4,265.6,6.4,3,Yes,Yes,29.09,High Risk
+2023-05-05,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,167,90.8,154.2,7.8,6,Yes,No,58.5,Moderate Risk
+2023-05-09,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,185,121.3,180.5,7.0,5,No,No,50.38,Moderate Risk
+2023-05-12,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,53,31.0,46.9,8.5,9,No,No,101.58,Low Risk
+2023-05-31,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,86,59.2,60.7,7.6,9,No,No,82.91,Low Risk
+2023-06-02,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,104,68.6,85.1,8.1,9,No,No,88.72,Moderate Risk
+2023-06-26,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,173,109.4,123.4,7.2,8,No,No,71.86,Moderate Risk
+2023-07-27,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,163,86.8,151.2,7.5,7,No,No,64.67,Moderate Risk
+2023-08-14,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,263,152.8,251.6,7.1,3,No,Yes,33.11,High Risk
+2023-08-15,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,203,107.6,156.3,6.6,7,No,No,57.23,High Risk
+2023-08-21,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,229,140.0,205.0,6.3,5,Yes,No,40.78,High Risk
+2023-09-01,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,174,117.8,174.3,7.4,7,No,No,66.5,Moderate Risk
+2023-09-08,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,92,55.9,88.8,8.0,6,No,No,62.14,Low Risk
+2023-11-20,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,276,164.0,258.3,6.5,5,No,No,41.92,High Risk
+2023-12-15,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,390,255.2,374.2,5.7,1,Yes,Yes,10.93,High Risk
+2023-12-21,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,321,191.6,262.3,6.5,2,Yes,No,21.3,High Risk
+2024-01-31,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,327,185.9,297.4,6.6,3,No,No,31.33,High Risk
+2024-02-08,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,86,39.3,55.4,8.1,9,No,No,90.13,Low Risk
+2024-02-14,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,266,163.0,213.0,7.0,4,Yes,No,35.91,High Risk
+2024-03-10,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,235,142.1,208.9,7.0,4,Yes,No,38.13,High Risk
+2024-03-13,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,237,135.1,214.2,7.5,6,No,No,57.09,High Risk
+2024-04-01,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,190,97.6,163.2,7.8,5,Yes,No,54.15,Moderate Risk
+2024-04-02,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,84,57.0,64.1,8.2,8,No,No,78.67,Low Risk
+2024-04-26,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,298,182.7,275.6,6.8,4,Yes,Yes,33.41,High Risk
+2024-04-30,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,53,29.6,63.0,7.4,8,No,No,75.23,Low Risk
+2024-05-09,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,217,127.2,183.1,6.3,5,No,No,42.45,High Risk

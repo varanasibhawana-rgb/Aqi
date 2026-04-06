@@ -1,0 +1,11 @@
+# STREAMLIT SECURITY (THE DIGITAL VAULT)
+.streamlit/secrets.toml
+
+# LOCAL RECOVERY
+/tmp/
+__pycache__/
+*.pyc
+
+# DATA ARCHIVES (OPTIONAL)
+# If your dataset is huge (>25MB), uncomment the next line:
+# final_india_aqi_dataset.xlsx

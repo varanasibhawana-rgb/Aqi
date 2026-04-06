@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+pydeck
+numpy
+requests
+openpyxl
+reportlab
+streamlit-js-eval
+streamlit-autorefresh
+bcrypt
